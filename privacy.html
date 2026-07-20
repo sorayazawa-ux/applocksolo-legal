@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="App Lockのプライバシーポリシー。端末内データ、スクリーンタイム、広告、課金の取扱いを説明します。">
+  <title>Privacy Policy | App Lock</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">App Lock Support</a>
+      <nav class="site-nav" aria-label="主要ナビゲーション">
+        <ul>
+          <li><a href="index.html">Support</a></li>
+          <li><a href="privacy.html" aria-current="page">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <header class="document-header">
+      <p class="eyebrow">App Lock</p>
+      <h1>プライバシーポリシー<br><span lang="en">Privacy Policy</span></h1>
+      <div class="meta">
+        <span>制定日：2026年7月19日</span>
+        <span>最終更新日：2026年7月19日</span>
+      </div>
+      <nav class="language-nav" aria-label="言語">
+        <ul>
+          <li><a href="#ja" lang="ja">日本語</a></li>
+          <li><a href="#en" lang="en">English</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section id="ja" class="language-section" lang="ja" aria-labelledby="ja-title">
+      <h2 id="ja-title">日本語</h2>
+
+      <div class="section-card">
+        <h3>1. 適用範囲と運営者</h3>
+        <p>本ポリシーは、App Lock（以下「本アプリ」）における情報の取扱いに適用されます。本アプリは、日本の個人開発者が「App Lock Support」の名称で提供しています。</p>
+        <p>本ポリシーは2026年7月19日時点の本アプリのソースコード、設定、組み込みSDKおよびビルド成果物を監査した結果に基づきます。Apple、Googleその他の第三者サービスによる処理には、各社の規約とポリシーも適用されます。</p>
+
+        <h3>2. 本アプリが端末内で取り扱う情報</h3>
+        <p>本アプリは、機能提供のため、次の情報を端末内で取り扱います。</p>
+        <ul>
+          <li>ユーザーがスクリーンタイムの選択画面で選んだアプリ、カテゴリ、Webドメインのトークン</li>
+          <li>選択件数、ロック時間、ロックの開始・終了予定時刻、実際の終了時刻、セッション識別子、ロック状態</li>
+          <li>予約ロックの名称、対象、曜日、開始・終了時刻、有効状態、更新日時</li>
+          <li>累計および日別のロック時間、オンボーディング完了状態、スクリーンタイム許可状態の記録、解除ボタン表示設定</li>
+          <li>広告表示間隔を管理する時刻と処理済みロックセッション識別子</li>
+          <li>StoreKitから取得する商品情報と、端末上で確認する現在の購入利用権</li>
+        </ul>
+        <p>これらのうち、ロックと予約に必要な情報は、アプリ本体と拡張機能が連携するため、App GroupのUserDefaultsに保存されます。広告表示間隔の情報は標準UserDefaultsに保存されます。コード監査では、Keychain、独自ファイル、CloudKit、iCloud、Firebase、独自サーバーへの保存処理は確認されませんでした。</p>
+
+        <h3>3. スクリーンタイム関連情報</h3>
+        <p>ユーザーがスクリーンタイムを許可すると、本アプリのDevice Activity Report拡張機能は、iOSが提供する範囲で次の情報を端末内で集計し、画面に表示します。</p>
+        <ul>
+          <li>端末の利用時間、日別・時間帯別の利用時間</li>
+          <li>アプリ名、Application Token、Bundle Identifierを利用した上位アプリの集計</li>
+          <li>アプリ別の利用時間、ピックアップ数、通知数</li>
+          <li>オンボーディング用の1日平均、上位アプリ、推計表示</li>
+        </ul>
+        <p>監査したReleaseコードでは、これらのスクリーンタイム分析値を永続保存する処理、広告リクエストのパラメータに含める処理、または開発者・Google・独自サーバーへ送信する処理は確認されませんでした。選択した対象のトークンと予約内容は、ロック機能のためApp Group内でアプリ本体と拡張機能の間に共有されます。</p>
+        <p>Appleの仕組みにより、保護されたトークンから取得・表示できる名称には制約があります。本アプリが端末上のすべてのアプリ名や利用状況へ無制限にアクセスできるわけではありません。</p>
+
+        <h3>4. 端末外へ送信される情報と広告</h3>
+        <p>無料利用時、本アプリはGoogle Mobile Ads SDKを用いてネイティブ広告と全画面広告を読み込みます。広告利用に先立ち、Google User Messaging Platform（UMP）SDKで同意情報を更新し、必要な地域では同意画面を表示します。PRO利用中は、本アプリのコードは広告SDKの新たな広告要求を停止します。</p>
+        <p>組み込みSDKのPrivacy Manifestは、Google Mobile Ads SDKおよびUMP SDKが次のデータを収集する可能性があると宣言しています。</p>
+        <ul>
+          <li>IPアドレスから推定される粗い位置情報</li>
+          <li>端末ID（広告識別子またはアプリ・開発者単位の識別子を含む可能性があります）</li>
+          <li>表示された広告などの広告データ</li>
+          <li>アプリ起動、タップ、広告操作などの製品操作情報</li>
+          <li>クラッシュ、性能、その他の診断情報</li>
+          <li>同意画面の提供に必要な粗い位置情報、製品操作、性能情報</li>
+        </ul>
+        <p>利用目的には、第三者広告、開発者の広告・マーケティング、分析、同意管理およびアプリ機能が含まれます。Google Mobile Ads SDKのManifestでは、粗い位置情報、端末ID、広告データ、製品操作がユーザーまたは端末に関連付けられるものとして、また端末IDがトラッキングに使用されるものとして宣言されています。実際の広告モード、同意、地域、端末設定およびAdMob管理画面の設定により処理は異なります。</p>
+        <p>監査時点の本アプリは、AppTrackingTransparencyの許可ダイアログを要求するコードおよびNSUserTrackingUsageDescriptionを含みません。ただし、これはGoogle Mobile Ads SDKによる他の識別子の利用や、Appleの定義するトラッキングの可能性がないことを意味しません。</p>
+
+        <h3>5. Analytics、クラッシュ情報および広告SDK</h3>
+        <p>本アプリ固有のコードには、Firebase Analytics、Firebase Crashlytics、その他の独立したAnalytics SDKまたはクラッシュ収集SDKは確認されませんでした。Firebaseの初期化、GoogleService-Info.plist、Firebase Authentication、Firestore、Remote Config、Functions、Performanceも確認されませんでした。</p>
+        <p>一方、Google Mobile Ads SDK自体のPrivacy Manifestは、広告および分析目的で製品操作、性能、診断、広告データ等を、分析目的でクラッシュデータを収集する可能性があると宣言しています。そのため、本アプリ全体として「Analyticsまたはクラッシュ情報を一切収集しない」とは表明しません。</p>
+
+        <h3>6. 課金情報</h3>
+        <p>本アプリはAppleのStoreKit 2を使用し、月額・年額の自動更新サブスクリプションと買い切り購入を提供できる構成です。商品と価格は購入画面またはApp Storeに表示される内容に従います。</p>
+        <p>本アプリは商品情報、現在の利用権、取引更新をStoreKitから取得し、署名検証後にPRO利用可否を端末上で判断します。コード監査では、レシート、Transaction情報、Apple Account情報または支払情報を開発者サーバーへ送信・保存する処理、独自のサーバー検証、App Store Server APIまたはServer Notificationsの処理は確認されませんでした。決済、購入履歴および返金はAppleが処理し、Appleのポリシーが適用されます。</p>
+
+        <h3>7. 通知</h3>
+        <p>監査したコードとInfo.plistには、UserNotificationsによる通知許可要求またはプッシュ通知のentitlementはありません。本アプリがユーザーへ通知を送信する機能は確認されませんでした。分析画面に表示される通知数は、iOSのスクリーンタイム記録から端末内で集計される他のアプリの通知回数です。</p>
+
+        <h3>8. アカウントとクラウド</h3>
+        <p>本アプリには、ログイン、匿名認証、Appleでサインイン、独自ユーザーID、Firebase UID、ユーザープロフィール、クラウドバックアップ、CloudKit同期またはアカウント削除機能は確認されませんでした。そのため、本アプリ内で削除するユーザーアカウントはありません。</p>
+
+        <h3>9. お問い合わせ情報</h3>
+        <p>ユーザーがメールで問い合わせる場合、メールアドレス、本文、任意で添付した情報をApp Lock Supportが受け取ります。これらは問い合わせ対応のために使用します。本アプリはメール本文を自動収集せず、mailtoリンクはユーザーが選んだメールアプリを開きます。メールの送受信には、ユーザーおよびApp Lock Supportが利用するメールサービス事業者のポリシーが適用されます。</p>
+
+        <h3>10. 利用目的</h3>
+        <ul>
+          <li>選択対象の制限、予約ロック、制限の解除および状態復元</li>
+          <li>端末内での利用状況およびロック記録の表示</li>
+          <li>PRO利用権の確認、購入および復元</li>
+          <li>無料利用時の広告配信、広告効果測定、同意管理</li>
+          <li>不具合対応およびユーザーサポート</li>
+          <li>不正利用防止、セキュリティ確保および法令対応</li>
+        </ul>
+
+        <h3>11. 第三者提供・委託先</h3>
+        <p>本アプリは、機能提供に必要な範囲で次の事業者のサービスを利用します。</p>
+        <ul>
+          <li><strong>Apple Inc.および関連会社：</strong>App Store、StoreKit、Family Controls、Device Activity、Managed Settingsの提供、購入・返金処理。</li>
+          <li><strong>Google LLCおよび広告配信パートナー：</strong>Google Mobile Adsによる広告配信、広告測定、診断・分析、UMPによる同意管理。</li>
+        </ul>
+        <p>本アプリ固有のコードがスクリーンタイムの選択トークン、アプリ別利用時間、ピックアップ数または通知数をこれらの広告サービスへ渡す処理は確認されませんでした。法令に基づく場合を除き、App Lock Supportがそれらを任意に第三者へ販売する処理も確認されませんでした。</p>
+
+        <h3>12. 保存期間と削除</h3>
+        <ul>
+          <li>ロック対象、予約、設定、累計・日別ロック記録は、ユーザーが変更・削除するか、アプリの保存領域がiOSにより削除されるまで端末内に保存されます。コード上に一律の自動削除期間はありません。</li>
+          <li>予約はアプリ内で編集、無効化または削除できます。対象は再選択により上書きできます。</li>
+          <li>本アプリには、すべてのローカル記録を一括削除する専用画面は確認されませんでした。アプリ削除後のApp Groupデータの扱いはiOS、バックアップ、復元状況に依存します。</li>
+          <li>StoreKitの購入履歴はApple Accountに関連してAppleが保持します。アプリを削除してもサブスクリプションは解約されません。</li>
+          <li>Googleおよび広告パートナーの保持期間や削除手続は各社のポリシー、ユーザーの同意、地域およびAdMob設定に依存し、本アプリのコードから一律には確定できません。</li>
+          <li>サポートメールの保持期間はコードでは定義されません。削除を希望する場合は、対象を特定できる情報を添えてお問い合わせください。</li>
+        </ul>
+        <p>広告に関する選択を変更できる地域では、「ヘルプ」に「広告のプライバシー設定」が表示されます。表示されない場合またはデータ削除に関する質問は、下記へお問い合わせください。</p>
+
+        <h3>13. セキュリティ</h3>
+        <p>スクリーンタイム関連の保存情報は、iOSのApp SandboxおよびApp Groupにより本アプリと指定された拡張機能の範囲で共有されます。もっとも、端末、OS、バックアップ、メールおよび第三者SDKを含むすべての環境について絶対的な安全性を保証することはできません。</p>
+
+        <h3>14. 子どものプライバシー</h3>
+        <p>本アプリは子どもを主な対象として設計されたサービスではなく、監査したコードに年齢、生年月日、氏名または連絡先を入力する機能はありません。未成年者が利用する場合は、保護者が端末設定、購入および広告のプライバシー選択を確認してください。未成年者からサポート連絡を行う必要がある場合は、保護者を通じてご連絡ください。</p>
+
+        <h3>15. 国際的なデータ移転</h3>
+        <p>広告、同意管理、App Storeまたはメールの提供に伴い、Google、Appleおよびメールサービス事業者が、ユーザーの居住国外を含む地域で情報を処理する場合があります。具体的な保存場所と保護措置は各事業者のポリシーおよび契約に従います。</p>
+
+        <h3>16. ユーザーの権利と同意の撤回</h3>
+        <p>適用法令に基づき、ユーザーはApp Lock Supportが保有する自己の情報について、確認、訂正、削除、処理の制限その他の権利を有する場合があります。広告の同意は、利用可能な場合は本アプリの「広告のプライバシー設定」から変更できます。スクリーンタイムの許可はiOS設定から撤回できますが、その場合は本アプリの主要機能が利用できなくなります。権利行使または質問は下記へご連絡ください。</p>
+
+        <h3>17. 本ポリシーの変更</h3>
+        <p>機能、SDK、法令または運用の変更に応じて本ポリシーを改定することがあります。重要な変更がある場合は、本ページの日付を更新し、適切な方法でお知らせします。</p>
+
+        <h3>18. お問い合わせ</h3>
+        <div class="contact-box">
+          <strong>App Lock Support</strong>
+          <a href="mailto:applock.support@gmail.com">applock.support@gmail.com</a>
+        </div>
+      </div>
+      <p class="top-link"><a href="#top">ページ上部へ</a></p>
+    </section>
+
+    <section id="en" class="language-section" lang="en" aria-labelledby="en-title">
+      <h2 id="en-title">English</h2>
+
+      <div class="section-card">
+        <h3>1. Scope and provider</h3>
+        <p>This policy applies to information handled by App Lock (the “App”). The App is provided by an individual developer in Japan under the public contact name “App Lock Support.”</p>
+        <p>This policy is based on an audit, as of July 19, 2026, of the App’s source code, settings, embedded SDKs, and build output. Processing by Apple, Google, or another third party is also subject to that provider’s terms and policies.</p>
+
+        <h3>2. Information handled on the device</h3>
+        <p>To provide its features, the App handles the following information on the device:</p>
+        <ul>
+          <li>Tokens for apps, categories, and web domains selected in the Screen Time picker</li>
+          <li>Selection counts, lock duration, planned and actual start/end times, session identifier, and lock state</li>
+          <li>Scheduled Lock name, targets, weekdays, start/end times, enabled state, and update time</li>
+          <li>Total and daily lock duration, onboarding status, a record of Screen Time authorization status, and unlock-button setting</li>
+          <li>Time of the last ad and a processed lock-session identifier used to control ad frequency</li>
+          <li>StoreKit product information and current purchase entitlements checked on the device</li>
+        </ul>
+        <p>Information needed by the App and its extensions is stored in App Group UserDefaults. Ad-frequency information is stored in standard UserDefaults. The code audit found no use of Keychain, custom data files, CloudKit, iCloud, Firebase, or a developer-operated server for storing this information.</p>
+
+        <h3>3. Screen Time information</h3>
+        <p>When Screen Time access is granted, the Device Activity Report extension processes the following information made available by iOS on the device and displays the results:</p>
+        <ul>
+          <li>Device usage duration and usage by day and hour</li>
+          <li>Top-app calculations using app name, Application Token, and Bundle Identifier</li>
+          <li>Per-app usage duration, pickup count, and notification count</li>
+          <li>Daily averages, top apps, and estimates shown during onboarding</li>
+        </ul>
+        <p>In the audited Release code, we found no operation that persistently stores these analysis values, adds them to ad-request parameters, or sends them to the developer, Google, or a developer-operated server. Selected target tokens and schedule information are shared only between the App and its extensions through the App Group for locking.</p>
+        <p>Apple restricts what names can be obtained or displayed from protected tokens. The App does not have unrestricted access to every app name or all activity on the device.</p>
+
+        <h3>4. Off-device transmission and advertising</h3>
+        <p>For free users, the App uses the Google Mobile Ads SDK to request native and full-screen ads. Before ads are requested, the Google User Messaging Platform (“UMP”) SDK refreshes consent information and presents a consent form where required. While PRO is active, App code stops making new ad requests.</p>
+        <p>The embedded SDK privacy manifests declare that Google Mobile Ads and UMP may collect:</p>
+        <ul>
+          <li>Coarse location estimated from an IP address</li>
+          <li>Device identifiers, potentially including an advertising identifier or an app/developer-bounded identifier</li>
+          <li>Advertising data, such as ads viewed</li>
+          <li>Product interaction, such as app launches, taps, and ad interactions</li>
+          <li>Crash, performance, and other diagnostic information</li>
+          <li>Coarse location, product interaction, and performance information needed to provide consent messaging</li>
+        </ul>
+        <p>Declared purposes include third-party advertising, developer advertising or marketing, analytics, consent management, and app functionality. The Google Mobile Ads manifest declares coarse location, device ID, advertising data, and product interaction as linked to a user or device, and declares Device ID as used for tracking. Actual processing varies with ad mode, consent, region, device settings, and the configuration in the AdMob console.</p>
+        <p>At the time of the audit, the App did not include code that presents the AppTrackingTransparency prompt or an NSUserTrackingUsageDescription string. This does not mean that Google Mobile Ads cannot use other identifiers or that tracking, as Apple defines it, is impossible.</p>
+
+        <h3>5. Analytics, crash information, and advertising SDKs</h3>
+        <p>The App’s own code does not include Firebase Analytics, Firebase Crashlytics, another standalone analytics SDK, or another standalone crash-reporting SDK. The audit found no Firebase initialization, GoogleService-Info.plist, Firebase Authentication, Firestore, Remote Config, Functions, or Performance.</p>
+        <p>However, the Google Mobile Ads privacy manifest declares potential collection of product interaction, performance, diagnostic, and advertising data for advertising and analytics, and crash data for analytics. The App therefore does not state that it collects no analytics or crash information at all.</p>
+
+        <h3>6. Purchases</h3>
+        <p>The App uses Apple StoreKit 2 and is configured to offer monthly and yearly auto-renewable subscriptions and a lifetime purchase. Products and prices are those displayed in the purchase screen or App Store.</p>
+        <p>The App obtains product information, current entitlements, and transaction updates from StoreKit and determines PRO access on the device after signature verification. The code audit found no operation that sends or stores receipts, transaction details, Apple Account information, or payment details on a developer server; no custom server validation; and no App Store Server API or Server Notifications handling. Apple processes payments, purchase history, and refunds under Apple’s policies.</p>
+
+        <h3>7. Notifications</h3>
+        <p>The audited code and Info.plist do not request UserNotifications authorization and do not include a push-notification entitlement. No feature for sending notifications to users was found. Notification counts shown in Analysis are calculated on the device from Screen Time records for other apps.</p>
+
+        <h3>8. Accounts and cloud services</h3>
+        <p>The audit found no login, anonymous authentication, Sign in with Apple, developer user ID, Firebase UID, user profile, cloud backup, CloudKit sync, or account-deletion feature. There is therefore no App account to delete.</p>
+
+        <h3>9. Support communications</h3>
+        <p>If a user contacts support by email, App Lock Support receives the sender’s email address, message, and any information voluntarily attached. This information is used to answer the request. The App does not automatically collect email contents; its mailto link opens the email app chosen by the user. The email providers used by the user and App Lock Support apply their own policies.</p>
+
+        <h3>10. Purposes of use</h3>
+        <ul>
+          <li>Applying and clearing restrictions, running schedules, and restoring state</li>
+          <li>Showing on-device usage analysis and lock records</li>
+          <li>Checking, purchasing, and restoring PRO entitlement</li>
+          <li>Serving ads to free users, measuring ads, and managing consent</li>
+          <li>Responding to bugs and support requests</li>
+          <li>Preventing abuse, maintaining security, and complying with law</li>
+        </ul>
+
+        <h3>11. Third parties and service providers</h3>
+        <p>The App uses these providers as needed to deliver its features:</p>
+        <ul>
+          <li><strong>Apple Inc. and affiliates:</strong> App Store, StoreKit, Family Controls, Device Activity, Managed Settings, purchase processing, and refunds.</li>
+          <li><strong>Google LLC and advertising partners:</strong> ad serving, ad measurement, diagnostics and analytics through Google Mobile Ads, and consent management through UMP.</li>
+        </ul>
+        <p>No App-specific code was found that passes Screen Time target tokens, per-app usage, pickups, or notification counts to these advertising services. No operation was found through which App Lock Support independently sells that information to a third party, except disclosure when required by law.</p>
+
+        <h3>12. Retention and deletion</h3>
+        <ul>
+          <li>Targets, schedules, settings, and total/daily lock records remain on the device until changed or deleted by the user or until iOS removes the App’s storage. The code defines no automatic retention period.</li>
+          <li>A schedule can be edited, disabled, or deleted in the App. Targets can be overwritten by selecting them again.</li>
+          <li>The audit found no dedicated control that deletes all local records at once. What remains after app deletion depends on iOS, backups, and restoration behavior.</li>
+          <li>Apple retains StoreKit purchase history with the Apple Account. Deleting the App does not cancel a subscription.</li>
+          <li>Retention and deletion by Google and advertising partners depend on their policies, consent, region, and AdMob configuration and cannot be determined solely from App code.</li>
+          <li>Support-email retention is not defined in code. To request deletion, contact us with enough information to identify the message.</li>
+        </ul>
+        <p>Where applicable, “Ad privacy settings” appears in Help so users can revise advertising choices. If it is not shown, or for a data-deletion question, contact us below.</p>
+
+        <h3>13. Security</h3>
+        <p>Screen Time-related stored data is protected by the iOS App Sandbox and shared through the App Group only with designated App extensions. Nevertheless, absolute security cannot be guaranteed across all devices, operating systems, backups, email, and third-party SDK environments.</p>
+
+        <h3>14. Children’s privacy</h3>
+        <p>The App is not designed primarily for children, and the audited code has no field for entering age, date of birth, name, or contact details. A parent or guardian should review device settings, purchases, and advertising privacy choices when a minor uses the App. A minor who needs support should contact us through a parent or guardian.</p>
+
+        <h3>15. International data transfers</h3>
+        <p>In providing advertising, consent management, App Store services, or email, Google, Apple, and email providers may process information in countries outside the user’s place of residence. Specific locations and safeguards are governed by each provider’s policies and agreements.</p>
+
+        <h3>16. User rights and withdrawal of consent</h3>
+        <p>Depending on applicable law, users may have rights to access, correct, delete, or restrict processing of information held by App Lock Support. Advertising choices can be changed through “Ad privacy settings” where available. Screen Time access can be revoked in iOS settings, although doing so disables core App features. Contact us to exercise a right or ask a question.</p>
+
+        <h3>17. Changes to this policy</h3>
+        <p>We may revise this policy as features, SDKs, laws, or operations change. For material changes, we will update the date on this page and provide notice by an appropriate method.</p>
+
+        <h3>18. Contact</h3>
+        <div class="contact-box">
+          <strong>App Lock Support</strong>
+          <a href="mailto:applock.support@gmail.com">applock.support@gmail.com</a>
+        </div>
+      </div>
+      <p class="top-link"><a href="#top">Back to top</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <nav aria-label="フッターナビゲーション">
+      <ul class="inline-list">
+        <li><a href="index.html">Support</a></li>
+        <li><a href="privacy.html" aria-current="page">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+      </ul>
+    </nav>
+    <p>© 2026 App Lock Support</p>
+  </footer>
+</body>
+</html>
