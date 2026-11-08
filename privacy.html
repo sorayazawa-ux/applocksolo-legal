@@ -28,7 +28,7 @@
       <h1>プライバシーポリシー<br><span lang="en">Privacy Policy</span></h1>
       <div class="meta">
         <span>制定日：2026年7月19日</span>
-        <span>最終更新日：2026年7月19日</span>
+        <span>最終更新日：2026年11月9日</span>
       </div>
       <nav class="language-nav" aria-label="言語">
         <ul>
@@ -43,8 +43,8 @@
 
       <div class="section-card">
         <h3>1. 適用範囲と運営者</h3>
-        <p>本ポリシーは、App Lock（以下「本アプリ」）における情報の取扱いに適用されます。本アプリは、日本の個人開発者が「App Lock Support」の名称で提供しています。</p>
-        <p>本ポリシーは2026年7月19日時点の本アプリのソースコード、設定、組み込みSDKおよびビルド成果物を監査した結果に基づきます。Apple、Googleその他の第三者サービスによる処理には、各社の規約とポリシーも適用されます。</p>
+        <p>本ポリシーは、LockKun（旧名称 App Lock、以下「本アプリ」）における情報の取扱いに適用されます。本アプリは、日本の個人開発者が「App Lock Support」の名称で提供しています。</p>
+        <p>本ポリシーは本アプリにおける情報の取扱いを説明します。2026年11月9日に、利用分析、購読情報およびApple Adsの広告効果測定に関する説明を更新しました。Apple、Google、RevenueCat、PostHogその他の第三者サービスによる処理には、各社の規約とポリシーも適用されます。</p>
 
         <h3>2. 本アプリが端末内で取り扱う情報</h3>
         <p>本アプリは、機能提供のため、次の情報を端末内で取り扱います。</p>
@@ -84,18 +84,24 @@
         <p>監査時点の本アプリは、AppTrackingTransparencyの許可ダイアログを要求するコードおよびNSUserTrackingUsageDescriptionを含みません。ただし、これはGoogle Mobile Ads SDKによる他の識別子の利用や、Appleの定義するトラッキングの可能性がないことを意味しません。</p>
 
         <h3>5. Analytics、クラッシュ情報および広告SDK</h3>
-        <p>本アプリ固有のコードには、Firebase Analytics、Firebase Crashlytics、その他の独立したAnalytics SDKまたはクラッシュ収集SDKは確認されませんでした。Firebaseの初期化、GoogleService-Info.plist、Firebase Authentication、Firestore、Remote Config、Functions、Performanceも確認されませんでした。</p>
-        <p>一方、Google Mobile Ads SDK自体のPrivacy Manifestは、広告および分析目的で製品操作、性能、診断、広告データ等を、分析目的でクラッシュデータを収集する可能性があると宣言しています。そのため、本アプリ全体として「Analyticsまたはクラッシュ情報を一切収集しない」とは表明しません。</p>
+        <p>本アプリはFirebase Analytics Core（Firebase iOS SDK 11.15.0）を使用し、AppLockSolo専用のFirebase/Google Analytics 4プロパティへ大まかな機能利用イベントを送信します。Firebase Analyticsは、アプリの起動・セッション等の自動イベントに加え、アプリインスタンス識別子、OS・端末情報、IPアドレスから推定されるおおよその地域などを収集する場合があります。StoreKitの購入イベントもFirebase SDKの既定動作で計測される場合があります。</p>
+        <p>本アプリが追加するカスタムイベントは、ロック・予約・分析・ヘルプ・PRO画面・広告の表示や操作、ロックの成功または失敗、対象の種類と件数の区分、ロック時間の区分、分析画面で選択された日が「今日・昨日・先週」等のどの区分か、に限られます。本アプリはFirebase AnalyticsへユーザーIDや任意のユーザープロパティを設定せず、選択したアプリ名、Webサイト名、Screen Timeトークン、Bundle Identifier、個別の利用時間、ピックアップ数、通知数、分析で選択した実際の日付、予約内容を送信しません。</p>
+        <p>本アプリはPostHog（米国リージョン）も使用し、App Store本番インストールに限って、同じ大まかなカスタムイベント、アプリのライフサイクルおよび画面表示イベントを送信します。PostHogのランダムなインストール識別子をRevenueCatのApp User IDおよび購読イベントの照合に使用します。氏名やメールアドレスをこの照合のために収集しません。選択したアプリ名、Webサイト名、Screen Timeトークン、Bundle Identifier、個別の利用時間、ピックアップ数、通知数、分析で選択した実際の日付、予約内容を送信しません。</p>
+        <p>PostHogのSession Replay、スクリーンショット録画、ネットワーク計測、ログ収集、生のUI操作自動収集、rage click、SurveyおよびFeature Flagイベントは有効にしません。PostHogは、この節に記載した大まかなイベント分析だけに使用します。</p>
+        <p>Firebase Crashlytics、Firebase Authentication、Firestore、Remote Config、Functions、Performanceは使用していません。一方、Google Mobile Ads SDK自体のPrivacy Manifestは、広告および分析目的で製品操作、性能、診断、広告データ等を、分析目的でクラッシュデータを収集する可能性があると宣言しています。そのため、本アプリ全体として「Analyticsまたはクラッシュ情報を一切収集しない」とは表明しません。</p>
+
+        <p>自動ロックの登録結果、作動時の制限適用結果、初回の成功、別日の再利用、有料機能の利用段階とイベント発生時刻を計測します。拡張機能の記録は端末内に一時保存し、アプリの次回起動時に送信します。選択した対象や設定した予約時刻は送信しません。</p>
+        <p>App Store本番インストールでは、Apple AdServicesが発行する広告アトリビューショントークンをRevenueCatへ送信します。RevenueCatはAppleから取得したApple Adsの流入元情報（利用可能なキャンペーン、広告グループ、キーワード等の識別情報）を購読イベントに関連付け、広告効果を分析します。この処理のために氏名、メールアドレス、選択したアプリ名やScreen Timeトークンを送信することはありません。</p>
 
         <h3>6. 課金情報</h3>
         <p>本アプリはAppleのStoreKit 2を使用し、月額・年額の自動更新サブスクリプションと買い切り購入を提供できる構成です。商品と価格は購入画面またはApp Storeに表示される内容に従います。</p>
-        <p>本アプリは商品情報、現在の利用権、取引更新をStoreKitから取得し、署名検証後にPRO利用可否を端末上で判断します。コード監査では、レシート、Transaction情報、Apple Account情報または支払情報を開発者サーバーへ送信・保存する処理、独自のサーバー検証、App Store Server APIまたはServer Notificationsの処理は確認されませんでした。決済、購入履歴および返金はAppleが処理し、Appleのポリシーが適用されます。</p>
+        <p>本アプリは商品情報、現在の利用権、取引更新をStoreKitから取得し、署名検証後にPRO利用可否を端末上で判断します。RevenueCat SDKに購読の照合に必要な取引・レシート情報とランダムなインストール識別子を送信します。RevenueCatとPostHogの連携を通じ、トライアル、課金成功、更新停止、決済失敗、期限切れなどの購読イベントを機能利用と関連付けて分析します。アプリを開いていない間の購読イベントも対象です。決済、購入履歴および返金はAppleが処理し、Appleのポリシーが適用されます。</p>
 
         <h3>7. 通知</h3>
-        <p>監査したコードとInfo.plistには、UserNotificationsによる通知許可要求またはプッシュ通知のentitlementはありません。本アプリがユーザーへ通知を送信する機能は確認されませんでした。分析画面に表示される通知数は、iOSのスクリーンタイム記録から端末内で集計される他のアプリの通知回数です。</p>
+        <p>本アプリは、許可された場合に、ロック終了やリマインダーなどのローカル通知を端末内で予約します。通知の許可や表示はiOSの設定から変更できます。これらの通知のために外部のプッシュ通知サーバーへ送信する処理はありません。</p>
 
         <h3>8. アカウントとクラウド</h3>
-        <p>本アプリには、ログイン、匿名認証、Appleでサインイン、独自ユーザーID、Firebase UID、ユーザープロフィール、クラウドバックアップ、CloudKit同期またはアカウント削除機能は確認されませんでした。そのため、本アプリ内で削除するユーザーアカウントはありません。</p>
+        <p>本アプリには、ログイン、匿名認証、Appleでサインイン、Firebase UID、ユーザープロフィール、クラウドバックアップ、CloudKit同期またはアカウント削除機能は確認されませんでした。本アプリ内で削除するログインアカウントはありません。利用分析には前述のランダムなインストール識別子を使用します。</p>
 
         <h3>9. お問い合わせ情報</h3>
         <p>ユーザーがメールで問い合わせる場合、メールアドレス、本文、任意で添付した情報をApp Lock Supportが受け取ります。これらは問い合わせ対応のために使用します。本アプリはメール本文を自動収集せず、mailtoリンクはユーザーが選んだメールアプリを開きます。メールの送受信には、ユーザーおよびApp Lock Supportが利用するメールサービス事業者のポリシーが適用されます。</p>
@@ -114,7 +120,9 @@
         <p>本アプリは、機能提供に必要な範囲で次の事業者のサービスを利用します。</p>
         <ul>
           <li><strong>Apple Inc.および関連会社：</strong>App Store、StoreKit、Family Controls、Device Activity、Managed Settingsの提供、購入・返金処理。</li>
-          <li><strong>Google LLCおよび広告配信パートナー：</strong>Google Mobile Adsによる広告配信、広告測定、診断・分析、UMPによる同意管理。</li>
+          <li><strong>Google LLCおよび広告配信パートナー：</strong>Google Mobile Adsによる広告配信、広告測定、診断・分析、UMPによる同意管理、Firebase Analyticsによる利用分析。</li>
+          <li><strong>RevenueCat, Inc.：</strong>購読イベントの計測・照合、Apple Adsの広告効果測定。</li>
+          <li><strong>PostHog, Inc.：</strong>ランダムな識別子を用いた利用状況・購読分析。</li>
         </ul>
         <p>本アプリ固有のコードがスクリーンタイムの選択トークン、アプリ別利用時間、ピックアップ数または通知数をこれらの広告サービスへ渡す処理は確認されませんでした。法令に基づく場合を除き、App Lock Supportがそれらを任意に第三者へ販売する処理も確認されませんでした。</p>
 
@@ -124,7 +132,7 @@
           <li>予約はアプリ内で編集、無効化または削除できます。対象は再選択により上書きできます。</li>
           <li>本アプリには、すべてのローカル記録を一括削除する専用画面は確認されませんでした。アプリ削除後のApp Groupデータの扱いはiOS、バックアップ、復元状況に依存します。</li>
           <li>StoreKitの購入履歴はApple Accountに関連してAppleが保持します。アプリを削除してもサブスクリプションは解約されません。</li>
-          <li>Googleおよび広告パートナーの保持期間や削除手続は各社のポリシー、ユーザーの同意、地域およびAdMob設定に依存し、本アプリのコードから一律には確定できません。</li>
+          <li>Google、RevenueCat、PostHogおよび広告パートナーの保持期間や削除手続は各社のポリシー、ユーザーの同意、地域およびAdMob設定に依存し、本アプリのコードから一律には確定できません。</li>
           <li>サポートメールの保持期間はコードでは定義されません。削除を希望する場合は、対象を特定できる情報を添えてお問い合わせください。</li>
         </ul>
         <p>広告に関する選択を変更できる地域では、「ヘルプ」に「広告のプライバシー設定」が表示されます。表示されない場合またはデータ削除に関する質問は、下記へお問い合わせください。</p>
@@ -136,7 +144,7 @@
         <p>本アプリは子どもを主な対象として設計されたサービスではなく、監査したコードに年齢、生年月日、氏名または連絡先を入力する機能はありません。未成年者が利用する場合は、保護者が端末設定、購入および広告のプライバシー選択を確認してください。未成年者からサポート連絡を行う必要がある場合は、保護者を通じてご連絡ください。</p>
 
         <h3>15. 国際的なデータ移転</h3>
-        <p>広告、同意管理、App Storeまたはメールの提供に伴い、Google、Appleおよびメールサービス事業者が、ユーザーの居住国外を含む地域で情報を処理する場合があります。具体的な保存場所と保護措置は各事業者のポリシーおよび契約に従います。</p>
+        <p>広告、同意管理、利用・購読分析、App Storeまたはメールの提供に伴い、Google、RevenueCat、PostHog、Appleおよびメールサービス事業者が、ユーザーの居住国外を含む地域で情報を処理する場合があります。具体的な保存場所と保護措置は各事業者のポリシーおよび契約に従います。</p>
 
         <h3>16. ユーザーの権利と同意の撤回</h3>
         <p>適用法令に基づき、ユーザーはApp Lock Supportが保有する自己の情報について、確認、訂正、削除、処理の制限その他の権利を有する場合があります。広告の同意は、利用可能な場合は本アプリの「広告のプライバシー設定」から変更できます。スクリーンタイムの許可はiOS設定から撤回できますが、その場合は本アプリの主要機能が利用できなくなります。権利行使または質問は下記へご連絡ください。</p>
@@ -158,8 +166,8 @@
 
       <div class="section-card">
         <h3>1. Scope and provider</h3>
-        <p>This policy applies to information handled by App Lock (the “App”). The App is provided by an individual developer in Japan under the public contact name “App Lock Support.”</p>
-        <p>This policy is based on an audit, as of July 19, 2026, of the App’s source code, settings, embedded SDKs, and build output. Processing by Apple, Google, or another third party is also subject to that provider’s terms and policies.</p>
+        <p>This policy applies to information handled by LockKun, formerly App Lock (the “App”). The App is provided by an individual developer in Japan under the public contact name “App Lock Support.”</p>
+        <p>This policy explains how the App handles information. Last updated: November 9, 2026, to describe usage analytics, subscription information, and Apple Ads attribution. Processing by Apple, Google, RevenueCat, PostHog, or another third party is also subject to that provider’s terms and policies.</p>
 
         <h3>2. Information handled on the device</h3>
         <p>To provide its features, the App handles the following information on the device:</p>
@@ -199,18 +207,24 @@
         <p>At the time of the audit, the App did not include code that presents the AppTrackingTransparency prompt or an NSUserTrackingUsageDescription string. This does not mean that Google Mobile Ads cannot use other identifiers or that tracking, as Apple defines it, is impossible.</p>
 
         <h3>5. Analytics, crash information, and advertising SDKs</h3>
-        <p>The App’s own code does not include Firebase Analytics, Firebase Crashlytics, another standalone analytics SDK, or another standalone crash-reporting SDK. The audit found no Firebase initialization, GoogleService-Info.plist, Firebase Authentication, Firestore, Remote Config, Functions, or Performance.</p>
-        <p>However, the Google Mobile Ads privacy manifest declares potential collection of product interaction, performance, diagnostic, and advertising data for advertising and analytics, and crash data for analytics. The App therefore does not state that it collects no analytics or crash information at all.</p>
+        <p>The App uses Firebase Analytics Core (Firebase iOS SDK 11.15.0) to send coarse feature-use events to the Firebase/Google Analytics 4 property dedicated to AppLockSolo. In addition to automatic lifecycle and session events, Firebase Analytics may collect an app-instance identifier, OS and device information, and approximate location inferred from an IP address. StoreKit purchase events can also be measured by the Firebase SDK’s default behavior.</p>
+        <p>The custom events added by the App are limited to views and interactions for Lock, Scheduled/Timer Lock, Analysis, Help, PRO screens, and ads; lock success or failure; buckets for target type, target count, and lock duration; and a category such as today, yesterday, or previous week for the date selected in Analysis. The App does not set a user ID or custom user properties in Firebase Analytics and does not send selected app names, website names, Screen Time tokens, bundle identifiers, individual usage duration, pickup counts, notification counts, selected analysis dates, or schedule contents.</p>
+        <p>The App also uses PostHog in the US region. Only on App Store production installations, it sends the same coarse custom events plus application-lifecycle and screen-view events. The App uses the random PostHog installation identifier as the RevenueCat App User ID to correlate subscription events with product usage. It does not collect names or email addresses for this linkage and does not send selected app names, website names, Screen Time tokens, bundle identifiers, individual usage duration, pickup counts, notification counts, selected analysis dates, or schedule contents.</p>
+        <p>PostHog Session Replay, screenshot recording, network telemetry, log capture, raw automatic UI-interaction capture, rage clicks, Surveys, and Feature Flag events are disabled. PostHog is used only for the coarse event analytics described in this section.</p>
+        <p>The App does not use Firebase Crashlytics, Firebase Authentication, Firestore, Remote Config, Functions, or Performance. However, the Google Mobile Ads privacy manifest declares potential collection of product interaction, performance, diagnostic, and advertising data for advertising and analytics, and crash data for analytics. The App therefore does not state that it collects no analytics or crash information at all.</p>
+
+        <p>We measure automatic-lock registration and shield-application results, first observed success, use on different days, premium-feature stages, and event occurrence times. Extension records are temporarily stored on the device and sent when the App next opens. Selected targets and configured schedule times are excluded.</p>
+        <p>On App Store production installations, the App sends the attribution token issued by Apple AdServices to RevenueCat. RevenueCat uses Apple Ads attribution received from Apple, including available campaign, ad group, and keyword identifiers, to correlate acquisition with subscription events and measure advertising performance. This does not send names, email addresses, selected app names, or Screen Time tokens.</p>
 
         <h3>6. Purchases</h3>
         <p>The App uses Apple StoreKit 2 and is configured to offer monthly and yearly auto-renewable subscriptions and a lifetime purchase. Products and prices are those displayed in the purchase screen or App Store.</p>
-        <p>The App obtains product information, current entitlements, and transaction updates from StoreKit and determines PRO access on the device after signature verification. The code audit found no operation that sends or stores receipts, transaction details, Apple Account information, or payment details on a developer server; no custom server validation; and no App Store Server API or Server Notifications handling. Apple processes payments, purchase history, and refunds under Apple’s policies.</p>
+        <p>The App obtains product information, current entitlements, and transaction updates from StoreKit and determines PRO access on the device after signature verification. The RevenueCat SDK sends transaction/receipt information required for subscription reconciliation and a random installation identifier to RevenueCat. The RevenueCat–PostHog integration correlates trials, successful payments, renewal cancellations, billing issues, and expirations with feature use, including subscription events while the App is closed. Apple processes payments, purchase history, and refunds under Apple’s policies.</p>
 
         <h3>7. Notifications</h3>
-        <p>The audited code and Info.plist do not request UserNotifications authorization and do not include a push-notification entitlement. No feature for sending notifications to users was found. Notification counts shown in Analysis are calculated on the device from Screen Time records for other apps.</p>
+        <p>When permission is granted, the App schedules local notifications on the device, such as lock-completion notices and reminders. Notification permission and presentation can be changed in iOS Settings. These local notifications do not require transmission to an external push-notification server.</p>
 
         <h3>8. Accounts and cloud services</h3>
-        <p>The audit found no login, anonymous authentication, Sign in with Apple, developer user ID, Firebase UID, user profile, cloud backup, CloudKit sync, or account-deletion feature. There is therefore no App account to delete.</p>
+        <p>The audit found no login, anonymous authentication, Sign in with Apple, Firebase UID, user profile, cloud backup, CloudKit sync, or account-deletion feature. There is no login account to delete within the App. Analytics uses the random installation identifier described above.</p>
 
         <h3>9. Support communications</h3>
         <p>If a user contacts support by email, App Lock Support receives the sender’s email address, message, and any information voluntarily attached. This information is used to answer the request. The App does not automatically collect email contents; its mailto link opens the email app chosen by the user. The email providers used by the user and App Lock Support apply their own policies.</p>
@@ -229,7 +243,9 @@
         <p>The App uses these providers as needed to deliver its features:</p>
         <ul>
           <li><strong>Apple Inc. and affiliates:</strong> App Store, StoreKit, Family Controls, Device Activity, Managed Settings, purchase processing, and refunds.</li>
-          <li><strong>Google LLC and advertising partners:</strong> ad serving, ad measurement, diagnostics and analytics through Google Mobile Ads, and consent management through UMP.</li>
+          <li><strong>Google LLC and advertising partners:</strong> ad serving, ad measurement, diagnostics and analytics through Google Mobile Ads, consent management through UMP, and usage analytics through Firebase Analytics.</li>
+          <li><strong>RevenueCat, Inc.:</strong> subscription telemetry, reconciliation, and Apple Ads attribution.</li>
+          <li><strong>PostHog, Inc.:</strong> product and subscription analytics using a random identifier.</li>
         </ul>
         <p>No App-specific code was found that passes Screen Time target tokens, per-app usage, pickups, or notification counts to these advertising services. No operation was found through which App Lock Support independently sells that information to a third party, except disclosure when required by law.</p>
 
@@ -239,7 +255,7 @@
           <li>A schedule can be edited, disabled, or deleted in the App. Targets can be overwritten by selecting them again.</li>
           <li>The audit found no dedicated control that deletes all local records at once. What remains after app deletion depends on iOS, backups, and restoration behavior.</li>
           <li>Apple retains StoreKit purchase history with the Apple Account. Deleting the App does not cancel a subscription.</li>
-          <li>Retention and deletion by Google and advertising partners depend on their policies, consent, region, and AdMob configuration and cannot be determined solely from App code.</li>
+          <li>Retention and deletion by Google, RevenueCat, PostHog, and advertising partners depend on their policies, consent, region, and AdMob configuration and cannot be determined solely from App code.</li>
           <li>Support-email retention is not defined in code. To request deletion, contact us with enough information to identify the message.</li>
         </ul>
         <p>Where applicable, “Ad privacy settings” appears in Help so users can revise advertising choices. If it is not shown, or for a data-deletion question, contact us below.</p>
@@ -251,7 +267,7 @@
         <p>The App is not designed primarily for children, and the audited code has no field for entering age, date of birth, name, or contact details. A parent or guardian should review device settings, purchases, and advertising privacy choices when a minor uses the App. A minor who needs support should contact us through a parent or guardian.</p>
 
         <h3>15. International data transfers</h3>
-        <p>In providing advertising, consent management, App Store services, or email, Google, Apple, and email providers may process information in countries outside the user’s place of residence. Specific locations and safeguards are governed by each provider’s policies and agreements.</p>
+        <p>In providing advertising, consent management, product and subscription analytics, App Store services, or email, Google, RevenueCat, PostHog, Apple, and email providers may process information in countries outside the user’s place of residence. Specific locations and safeguards are governed by each provider’s policies and agreements.</p>
 
         <h3>16. User rights and withdrawal of consent</h3>
         <p>Depending on applicable law, users may have rights to access, correct, delete, or restrict processing of information held by App Lock Support. Advertising choices can be changed through “Ad privacy settings” where available. Screen Time access can be revoked in iOS settings, although doing so disables core App features. Contact us to exercise a right or ask a question.</p>
@@ -281,3 +297,4 @@
   </footer>
 </body>
 </html>
+
