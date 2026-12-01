@@ -28,7 +28,7 @@
       <h1>プライバシーポリシー<br><span lang="en">Privacy Policy</span></h1>
       <div class="meta">
         <span>制定日：2026年7月19日</span>
-        <span>最終更新日：2026年11月9日</span>
+        <span>最終更新日：2026年12月2日</span>
       </div>
       <nav class="language-nav" aria-label="言語">
         <ul>
@@ -44,7 +44,7 @@
       <div class="section-card">
         <h3>1. 適用範囲と運営者</h3>
         <p>本ポリシーは、LockKun（旧名称 App Lock、以下「本アプリ」）における情報の取扱いに適用されます。本アプリは、日本の個人開発者が「App Lock Support」の名称で提供しています。</p>
-        <p>本ポリシーは本アプリにおける情報の取扱いを説明します。2026年11月9日に、利用分析、購読情報およびApple Adsの広告効果測定に関する説明を更新しました。Apple、Google、RevenueCat、PostHogその他の第三者サービスによる処理には、各社の規約とポリシーも適用されます。</p>
+        <p>本ポリシーは本アプリにおける情報の取扱いを説明します。2026年11月9日に、利用分析、購読情報およびApple Adsの広告効果測定に関する説明を更新しました。2026年12月2日に、「今すぐロック」を利用中の人数の表示に関する説明を追加しました。Apple、Google、RevenueCat、PostHogその他の第三者サービスによる処理には、各社の規約とポリシーも適用されます。</p>
 
         <h3>2. 本アプリが端末内で取り扱う情報</h3>
         <p>本アプリは、機能提供のため、次の情報を端末内で取り扱います。</p>
@@ -88,7 +88,8 @@
         <p>本アプリが追加するカスタムイベントは、ロック・予約・分析・ヘルプ・PRO画面・広告の表示や操作、ロックの成功または失敗、対象の種類と件数の区分、ロック時間の区分、分析画面で選択された日が「今日・昨日・先週」等のどの区分か、に限られます。本アプリはFirebase AnalyticsへユーザーIDや任意のユーザープロパティを設定せず、選択したアプリ名、Webサイト名、Screen Timeトークン、Bundle Identifier、個別の利用時間、ピックアップ数、通知数、分析で選択した実際の日付、予約内容を送信しません。</p>
         <p>本アプリはPostHog（米国リージョン）も使用し、App Store本番インストールに限って、同じ大まかなカスタムイベント、アプリのライフサイクルおよび画面表示イベントを送信します。PostHogのランダムなインストール識別子をRevenueCatのApp User IDおよび購読イベントの照合に使用します。氏名やメールアドレスをこの照合のために収集しません。選択したアプリ名、Webサイト名、Screen Timeトークン、Bundle Identifier、個別の利用時間、ピックアップ数、通知数、分析で選択した実際の日付、予約内容を送信しません。</p>
         <p>PostHogのSession Replay、スクリーンショット録画、ネットワーク計測、ログ収集、生のUI操作自動収集、rage click、SurveyおよびFeature Flagイベントは有効にしません。PostHogは、この節に記載した大まかなイベント分析だけに使用します。</p>
-        <p>Firebase Crashlytics、Firebase Authentication、Firestore、Remote Config、Functions、Performanceは使用していません。一方、Google Mobile Ads SDK自体のPrivacy Manifestは、広告および分析目的で製品操作、性能、診断、広告データ等を、分析目的でクラッシュデータを収集する可能性があると宣言しています。そのため、本アプリ全体として「Analyticsまたはクラッシュ情報を一切収集しない」とは表明しません。</p>
+        <p>「今すぐロック」を利用中の人数を表示するため、本アプリはロックを開始したときに、ランダムに作成した文書IDとロックの終了予定時刻だけをCloud Firestore（Google）へ送信し、途中で終了したときや無料枠の上限で終了時刻が早まったときは、その終了時刻に更新します。この文書IDはロックごとに新しく作成し、Firebase Analytics、PostHog、RevenueCatの識別子やユーザーIDとは関連付けません。アプリ名、Webサイト名、Screen Timeトークン、選択した対象、予約内容は送信しません。アプリは、終了予定時刻が現在より後の件数だけを取得して表示します。送信した記録は、終了予定時刻を過ぎた後にFirestoreの自動削除設定により削除されます。</p>
+        <p>Firebase Crashlytics、Firebase Authentication、Remote Config、Functions、Performanceは使用していません。一方、Google Mobile Ads SDK自体のPrivacy Manifestは、広告および分析目的で製品操作、性能、診断、広告データ等を、分析目的でクラッシュデータを収集する可能性があると宣言しています。そのため、本アプリ全体として「Analyticsまたはクラッシュ情報を一切収集しない」とは表明しません。</p>
 
         <p>自動ロックの登録結果、作動時の制限適用結果、初回の成功、別日の再利用、有料機能の利用段階とイベント発生時刻を計測します。拡張機能の記録は端末内に一時保存し、アプリの次回起動時に送信します。選択した対象や設定した予約時刻は送信しません。</p>
         <p>App Store本番インストールでは、Apple AdServicesが発行する広告アトリビューショントークンをRevenueCatへ送信します。RevenueCatはAppleから取得したApple Adsの流入元情報（利用可能なキャンペーン、広告グループ、キーワード等の識別情報）を購読イベントに関連付け、広告効果を分析します。この処理のために氏名、メールアドレス、選択したアプリ名やScreen Timeトークンを送信することはありません。</p>
@@ -167,7 +168,7 @@
       <div class="section-card">
         <h3>1. Scope and provider</h3>
         <p>This policy applies to information handled by LockKun, formerly App Lock (the “App”). The App is provided by an individual developer in Japan under the public contact name “App Lock Support.”</p>
-        <p>This policy explains how the App handles information. Last updated: November 9, 2026, to describe usage analytics, subscription information, and Apple Ads attribution. Processing by Apple, Google, RevenueCat, PostHog, or another third party is also subject to that provider’s terms and policies.</p>
+        <p>This policy explains how the App handles information. Updated on November 9, 2026, to describe usage analytics, subscription information, and Apple Ads attribution, and on December 2, 2026, to describe the Lock Now live count. Processing by Apple, Google, RevenueCat, PostHog, or another third party is also subject to that provider’s terms and policies.</p>
 
         <h3>2. Information handled on the device</h3>
         <p>To provide its features, the App handles the following information on the device:</p>
@@ -211,7 +212,8 @@
         <p>The custom events added by the App are limited to views and interactions for Lock, Scheduled/Timer Lock, Analysis, Help, PRO screens, and ads; lock success or failure; buckets for target type, target count, and lock duration; and a category such as today, yesterday, or previous week for the date selected in Analysis. The App does not set a user ID or custom user properties in Firebase Analytics and does not send selected app names, website names, Screen Time tokens, bundle identifiers, individual usage duration, pickup counts, notification counts, selected analysis dates, or schedule contents.</p>
         <p>The App also uses PostHog in the US region. Only on App Store production installations, it sends the same coarse custom events plus application-lifecycle and screen-view events. The App uses the random PostHog installation identifier as the RevenueCat App User ID to correlate subscription events with product usage. It does not collect names or email addresses for this linkage and does not send selected app names, website names, Screen Time tokens, bundle identifiers, individual usage duration, pickup counts, notification counts, selected analysis dates, or schedule contents.</p>
         <p>PostHog Session Replay, screenshot recording, network telemetry, log capture, raw automatic UI-interaction capture, rage clicks, Surveys, and Feature Flag events are disabled. PostHog is used only for the coarse event analytics described in this section.</p>
-        <p>The App does not use Firebase Crashlytics, Firebase Authentication, Firestore, Remote Config, Functions, or Performance. However, the Google Mobile Ads privacy manifest declares potential collection of product interaction, performance, diagnostic, and advertising data for advertising and analytics, and crash data for analytics. The App therefore does not state that it collects no analytics or crash information at all.</p>
+        <p>To show how many people are using Lock Now, the App sends Cloud Firestore (Google) only a randomly generated document ID and the planned end time when a lock starts, and updates that end time if the lock ends early or the free-tier limit moves it earlier. The document ID is new for every lock and is not linked to Firebase Analytics, PostHog, or RevenueCat identifiers or to any user ID. App names, website names, Screen Time tokens, selected targets, and schedules are not sent. The App only retrieves the number of records whose planned end time is still in the future. Records are deleted by a Firestore automatic deletion (TTL) policy after their planned end time.</p>
+        <p>The App does not use Firebase Crashlytics, Firebase Authentication, Remote Config, Functions, or Performance. However, the Google Mobile Ads privacy manifest declares potential collection of product interaction, performance, diagnostic, and advertising data for advertising and analytics, and crash data for analytics. The App therefore does not state that it collects no analytics or crash information at all.</p>
 
         <p>We measure automatic-lock registration and shield-application results, first observed success, use on different days, premium-feature stages, and event occurrence times. Extension records are temporarily stored on the device and sent when the App next opens. Selected targets and configured schedule times are excluded.</p>
         <p>On App Store production installations, the App sends the attribution token issued by Apple AdServices to RevenueCat. RevenueCat uses Apple Ads attribution received from Apple, including available campaign, ad group, and keyword identifiers, to correlate acquisition with subscription events and measure advertising performance. This does not send names, email addresses, selected app names, or Screen Time tokens.</p>
