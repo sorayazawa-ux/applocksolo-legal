@@ -1,0 +1,61 @@
+## Mam kupione PRO, ale nie mogę z niego korzystać {#purchase-restore}
+Wypróbuj po kolei te kroki.
+1. Stuknij **„PRO”** u góry karty Blokada, a na następnym ekranie **„Przywróć zakupy”**.
+2. Jeśli to nie pomoże, sprawdź, czy w App Store używasz **tego samego konta Apple co przy zakupie**.
+3. Jeśli problem nie zniknie, **całkowicie zamknij LockKun, otwórz ponownie** i jeszcze raz stuknij „Przywróć zakupy”.
+
+Subskrypcję sprawdzisz na iPhonie w **Ustawienia → Twoje imię i nazwisko → Subskrypcje**.
+
+## Blokada się skończyła, a aplikacja się nie otwiera {#lock-stuck}
+1. Na karcie Ustawienia w LockKun stuknij **„Odśwież”**.
+2. Sprawdź **Harmonogram** i **Hamulec**. Wybrane tam aplikacje pozostają zablokowane nawet po zakończeniu zwykłej blokady.
+3. Jeśli problem nie zniknie, **uruchom ponownie iPhone’a** i jeszcze raz stuknij „Odśwież”.
+
+## Po blokadzie ikona aplikacji wygląda nieprawidłowo {#broken-icon}
+Najpierw **uruchom ponownie iPhone’a**. Jeśli to nie pomoże, zainstaluj aplikację ponownie.
+1. Upewnij się, że wszystkie blokady się zakończyły. W trakcie blokady nie można usuwać aplikacji.
+2. Przytrzymaj aplikację na ekranie początkowym i wybierz **„Usuń aplikację”**.
+3. Zainstaluj ją ponownie z App Store.
+
+Usunięcie aplikacji może też usunąć jej dane. Najpierw zrób kopię tego, czego potrzebujesz.
+
+## Wybrana aplikacja nie jest blokowana {#lock-not-working}
+1. Na karcie Blokada sprawdź, czy aplikacja jest **zaznaczona**.
+2. Na iPhonie w **Ustawienia → Aplikacje → LockKun** sprawdź, czy dostęp do funkcji Czas przed ekranem jest włączony.
+3. **Całkowicie zamknij LockKun, otwórz ponownie** i jeszcze raz uruchom blokadę.
+4. Jeśli problem nie zniknie, **uruchom ponownie iPhone’a** i spróbuj jeszcze raz.
+
+## Blokowane są też aplikacje, których nie wybrano {#extra-apps}
+Po wybraniu **kategorii** blokowane są wszystkie aplikacje, które do niej należą.
+
+Aby zablokować tylko niektóre, odznacz kategorię i wybierz aplikacje pojedynczo.
+
+## Nie mogę wybrać aplikacji do zablokowania {#selection-limit}
+Ze względu na ograniczenia Apple możesz jednocześnie zablokować maksymalnie **50 aplikacji i 50 stron internetowych**.
+
+Aby zablokować więcej aplikacji, wybierz kategorie zamiast pojedynczych aplikacji.
+
+## Nie mogę znaleźć Safari {#safari}
+Wpisz **„Safari”** w polu wyszukiwania na ekranie wyboru aplikacji.
+
+## Czy mogę zablokować aplikację Ustawienia na iPhonie? {#settings-app}
+Nie. Aplikacja Ustawienia nie pojawia się na ekranie wyboru aplikacji.
+
+## Blokada została włączona przez pomyłkę {#lock-mistake}
+Rozpoczętej blokady **nie można zakończyć wcześniej.**
+
+Przed rozpoczęciem sprawdź aplikacje i czas na ekranie potwierdzenia.
+
+## Chcę anulować subskrypcję {#purchase-cancel}
+Możesz to zrobić na iPhonie w **Ustawienia → Twoje imię i nazwisko → Subskrypcje → LockKun**.
+
+Anuluj **co najmniej 24 godziny przed** kolejnym odnowieniem. Dotyczy to także bezpłatnego okresu próbnego.
+
+**Usunięcie aplikacji nie anuluje subskrypcji.**
+
+[Jak anulować subskrypcję (Apple)](https://support.apple.com/pl-pl/118428)
+
+## Chcę otrzymać zwrot pieniędzy {#purchase-refund}
+Wszystkie zwroty rozpatruje Apple. Zgłoś się bezpośrednio do Apple.
+
+[Jak poprosić o zwrot pieniędzy (Apple)](https://support.apple.com/pl-pl/118223)

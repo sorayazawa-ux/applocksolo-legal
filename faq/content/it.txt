@@ -1,0 +1,61 @@
+## Ho acquistato PRO, ma non riesco a usarlo {#purchase-restore}
+Prova questi passaggi nell’ordine.
+1. Tocca **“PRO”** in alto nella scheda Blocco, poi **“Ripristina acquisti”** nella schermata successiva.
+2. Se non funziona, controlla di aver effettuato l’accesso all’App Store con **lo stesso Apple Account usato per l’acquisto**.
+3. Se il problema continua, **chiudi del tutto LockKun, riaprila** e tocca di nuovo “Ripristina acquisti”.
+
+Puoi controllare l’abbonamento su iPhone in **Impostazioni → il tuo nome → Abbonamenti**.
+
+## Il blocco è finito, ma un’app non si apre {#lock-stuck}
+1. Nella scheda Impostazioni di LockKun, tocca **“Aggiorna”**.
+2. Controlla **Orari** e **Freno**. Le app selezionate lì restano bloccate anche dopo la fine di “Blocca ora”.
+3. Se il problema continua, **riavvia l’iPhone** e tocca di nuovo “Aggiorna”.
+
+## Dopo un blocco l’icona di un’app è sbagliata {#broken-icon}
+Per prima cosa **riavvia l’iPhone**. Se non basta, reinstalla l’app.
+1. Controlla che tutti i blocchi siano terminati. Durante un blocco non puoi eliminare le app.
+2. Tieni premuta l’app nella schermata Home e scegli **“Elimina app”**.
+3. Installala di nuovo dall’App Store.
+
+Eliminando un’app potresti perdere anche i suoi dati. Fai prima un backup di ciò che ti serve.
+
+## Un’app selezionata non viene bloccata {#lock-not-working}
+1. Nella scheda Blocco, controlla che l’app sia **selezionata**.
+2. Su iPhone, in **Impostazioni → App → LockKun**, controlla che l’accesso a Tempo di utilizzo sia attivo.
+3. **Chiudi del tutto LockKun, riaprila** e avvia di nuovo il blocco.
+4. Se il problema continua, **riavvia l’iPhone** e riprova.
+
+## Vengono bloccate anche app non selezionate {#extra-apps}
+Se selezioni una **categoria**, vengono bloccate tutte le sue app.
+
+Per bloccarne solo alcune, deseleziona la categoria e scegli le app una per una.
+
+## Non riesco a selezionare le app da bloccare {#selection-limit}
+A causa dei limiti di Apple, puoi bloccare al massimo **50 app e 50 siti web** alla volta.
+
+Per bloccare più app, seleziona le categorie invece delle singole app.
+
+## Non trovo Safari {#safari}
+Scrivi **“Safari”** nel campo di ricerca della schermata di selezione delle app per selezionarlo.
+
+## Posso bloccare l’app Impostazioni dell’iPhone? {#settings-app}
+No. L’app Impostazioni non compare nella schermata di selezione delle app.
+
+## Ho avviato un blocco per sbaglio {#lock-mistake}
+Una volta avviato, il blocco **non può essere interrotto in anticipo.**
+
+Controlla bene app e durata nella schermata di conferma prima di iniziare.
+
+## Voglio annullare l’abbonamento {#purchase-cancel}
+Puoi annullarlo su iPhone in **Impostazioni → il tuo nome → Abbonamenti → LockKun**.
+
+Annullalo **almeno 24 ore prima** del prossimo rinnovo. Vale anche per la prova gratuita.
+
+**Eliminare l’app non annulla l’abbonamento.**
+
+[Come annullare un abbonamento (Apple)](https://support.apple.com/it-it/118428)
+
+## Voglio un rimborso {#purchase-refund}
+Apple gestisce tutte le richieste di rimborso e decide l’esito. Rivolgiti direttamente ad Apple.
+
+[Come richiedere un rimborso (Apple)](https://support.apple.com/it-it/118223)

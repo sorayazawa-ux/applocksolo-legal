@@ -1,0 +1,61 @@
+## Ik heb PRO gekocht, maar kan het niet gebruiken {#purchase-restore}
+Probeer deze stappen op volgorde.
+1. Tik boven in het tabblad Vergrendelen op **‘PRO’** en daarna op **‘Herstel aankopen’**.
+2. Lukt dat niet, controleer dan of je in de App Store bent ingelogd met **hetzelfde Apple Account als bij de aankoop**.
+3. Werkt het nog steeds niet, **sluit LockKun dan helemaal af, open de app opnieuw** en tik nog eens op ‘Herstel aankopen’.
+
+Je abonnement vind je op je iPhone bij **Instellingen → je naam → Abonnementen**.
+
+## De blokkering is voorbij, maar een app gaat niet open {#lock-stuck}
+1. Tik in het tabblad Instellingen van LockKun op **‘Vernieuw’**.
+2. Controleer **Schema** en **Rem**. Apps die je daar hebt gekozen, blijven geblokkeerd, ook als de directe vergrendeling voorbij is.
+3. Werkt het nog steeds niet, **start je iPhone dan opnieuw op** en tik nog eens op ‘Vernieuw’.
+
+## Een app-symbool ziet er na een blokkering verkeerd uit {#broken-icon}
+**Start eerst je iPhone opnieuw op.** Helpt dat niet, installeer de app dan opnieuw.
+1. Controleer of alle blokkeringen voorbij zijn. Tijdens een blokkering kun je geen apps verwijderen.
+2. Houd de app op het beginscherm ingedrukt en kies **‘Verwijder app’**.
+3. Installeer de app opnieuw via de App Store.
+
+Als je een app verwijdert, kunnen ook de gegevens verdwijnen. Maak eerst een back-up van wat je nodig hebt.
+
+## Een gekozen app wordt niet geblokkeerd {#lock-not-working}
+1. Controleer in het tabblad Vergrendelen of de app is **geselecteerd**.
+2. Controleer op je iPhone bij **Instellingen → Apps → LockKun** of de toegang tot Schermtijd aanstaat.
+3. **Sluit LockKun helemaal af, open de app opnieuw** en start de blokkering nog eens.
+4. Werkt het nog steeds niet, **start je iPhone dan opnieuw op** en probeer het nog eens.
+
+## Ook apps die ik niet heb gekozen, zijn geblokkeerd {#extra-apps}
+Als je een **categorie** kiest, worden alle apps daarin geblokkeerd.
+
+Wil je alleen bepaalde apps blokkeren, deselecteer dan de categorie en kies de apps een voor een.
+
+## Ik kan de gewenste apps niet selecteren {#selection-limit}
+Door de beperkingen van Apple kun je maximaal **50 apps en 50 websites** tegelijk blokkeren.
+
+Wil je meer apps blokkeren, kies dan categorieën in plaats van losse apps.
+
+## Ik kan Safari niet vinden {#safari}
+Typ **‘Safari’** in het zoekveld van het app-selectiescherm om het te kiezen.
+
+## Kan ik de iPhone-app Instellingen blokkeren? {#settings-app}
+Nee. De app Instellingen staat niet in het app-selectiescherm.
+
+## Ik heb per ongeluk een blokkering gestart {#lock-mistake}
+Een gestarte blokkering **kan niet eerder worden beëindigd.**
+
+Controleer de apps en de duur op het bevestigingsscherm voordat je begint.
+
+## Ik wil mijn abonnement opzeggen {#purchase-cancel}
+Opzeggen doe je op je iPhone bij **Instellingen → je naam → Abonnementen → LockKun**.
+
+Zeg **minstens 24 uur vóór** de volgende verlenging op. Dat geldt ook voor de gratis proefperiode.
+
+**Als je de app verwijdert, wordt je abonnement niet opgezegd.**
+
+[Een abonnement opzeggen (Apple)](https://support.apple.com/nl-nl/118428)
+
+## Ik wil mijn geld terug {#purchase-refund}
+Apple behandelt alle terugbetalingen en beslist erover. Vraag het rechtstreeks aan bij Apple.
+
+[Een terugbetaling aanvragen (Apple)](https://support.apple.com/nl-nl/118223)

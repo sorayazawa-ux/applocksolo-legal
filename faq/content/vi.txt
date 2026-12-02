@@ -1,0 +1,61 @@
+## Tôi đã mua PRO nhưng không dùng được {#purchase-restore}
+Hãy thử lần lượt các bước sau.
+1. Chạm vào **“PRO”** ở phía trên tab Khóa, rồi chạm vào **“Khôi phục giao dịch mua”** ở màn hình tiếp theo.
+2. Nếu không được, hãy kiểm tra xem bạn có đăng nhập App Store bằng **đúng Tài khoản Apple đã dùng để mua** không.
+3. Nếu vẫn không được, hãy **đóng hẳn LockKun rồi mở lại** và chạm lại vào “Khôi phục giao dịch mua”.
+
+Bạn có thể xem gói đăng ký trên iPhone trong **Cài đặt → tên của bạn → Đăng ký**.
+
+## Đã hết thời gian khóa nhưng ứng dụng không mở được {#lock-stuck}
+1. Trong tab Cài đặt của LockKun, chạm vào **“Làm mới”**.
+2. Kiểm tra **Lịch** và **Phanh**. Ứng dụng được chọn ở đó vẫn bị chặn dù phiên khóa ngay đã kết thúc.
+3. Nếu vẫn không được, hãy **khởi động lại iPhone** rồi chạm lại vào “Làm mới”.
+
+## Biểu tượng ứng dụng bị lỗi sau khi khóa {#broken-icon}
+Trước tiên, hãy **khởi động lại iPhone**. Nếu vẫn lỗi, hãy cài lại ứng dụng đó.
+1. Đảm bảo mọi phiên khóa đã kết thúc. Không thể xóa ứng dụng trong khi khóa.
+2. Chạm và giữ ứng dụng trên Màn hình chính rồi chọn **“Xóa ứng dụng”**.
+3. Cài đặt lại từ App Store.
+
+Xóa ứng dụng có thể xóa cả dữ liệu của ứng dụng. Hãy sao lưu những gì bạn cần trước.
+
+## Ứng dụng đã chọn không bị khóa {#lock-not-working}
+1. Trong tab Khóa, kiểm tra xem ứng dụng đã **được chọn** chưa.
+2. Trên iPhone, vào **Cài đặt → Ứng dụng → LockKun** và kiểm tra xem quyền Thời gian sử dụng đã bật chưa.
+3. **Đóng hẳn LockKun rồi mở lại** và bắt đầu khóa lần nữa.
+4. Nếu vẫn không được, hãy **khởi động lại iPhone** rồi thử lại.
+
+## Ứng dụng tôi không chọn cũng bị khóa {#extra-apps}
+Khi bạn chọn một **danh mục**, mọi ứng dụng trong đó đều bị khóa.
+
+Để chỉ khóa một số ứng dụng, hãy bỏ chọn danh mục và chọn từng ứng dụng.
+
+## Tôi không chọn được ứng dụng muốn khóa {#selection-limit}
+Do giới hạn của Apple, bạn chỉ có thể khóa tối đa **50 ứng dụng và 50 trang web** cùng lúc.
+
+Để khóa nhiều ứng dụng hơn, hãy chọn danh mục thay vì từng ứng dụng.
+
+## Tôi không tìm thấy Safari {#safari}
+Nhập **“Safari”** vào ô tìm kiếm trên màn hình chọn ứng dụng để chọn.
+
+## Có thể khóa ứng dụng Cài đặt của iPhone không? {#settings-app}
+Không. Ứng dụng Cài đặt không xuất hiện trên màn hình chọn ứng dụng.
+
+## Tôi lỡ bắt đầu khóa {#lock-mistake}
+Khi đã bắt đầu, **không thể kết thúc khóa sớm.**
+
+Hãy kiểm tra ứng dụng và thời gian trên màn hình xác nhận trước khi bắt đầu.
+
+## Tôi muốn hủy gói đăng ký {#purchase-cancel}
+Bạn có thể hủy trên iPhone trong **Cài đặt → tên của bạn → Đăng ký → LockKun**.
+
+Hãy hủy **ít nhất 24 giờ trước** ngày gia hạn tiếp theo. Điều này cũng áp dụng cho bản dùng thử miễn phí.
+
+**Xóa ứng dụng không hủy gói đăng ký.**
+
+[Cách hủy gói đăng ký (Apple)](https://support.apple.com/vi-vn/118428)
+
+## Tôi muốn được hoàn tiền {#purchase-refund}
+Apple tiếp nhận và quyết định mọi yêu cầu hoàn tiền. Vui lòng gửi yêu cầu trực tiếp cho Apple.
+
+[Cách yêu cầu hoàn tiền (Apple)](https://support.apple.com/vi-vn/118223)

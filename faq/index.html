@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#060607">
+  <title>よくある質問 | ロックくん</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column;
+      background: #060607; color: #fff;
+      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Segoe UI", system-ui, sans-serif;
+    }
+    main { flex: 1; width: 100%; max-width: 640px; margin: 0 auto; padding: calc(24px + env(safe-area-inset-top)) 20px 32px; }
+    h1 { margin: 0 0 14px; font-size: 22px; line-height: 1.4; }
+    body.in-app h1 { display: none; }
+    body.in-app main { padding-top: 12px; }
+
+    summary {
+      display: flex; gap: 12px; padding: 10px 0;
+      font-weight: 700; line-height: 1.5; cursor: pointer; list-style: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::before {
+      content: ""; flex: none; width: 9px; height: 10px; margin-top: 7px;
+      background: currentColor; clip-path: polygon(0 0, 100% 50%, 0 100%);
+    }
+    [dir=rtl] summary::before { transform: scaleX(-1); }
+    details[open] > summary::before { transform: rotate(90deg) !important; }
+    summary:focus-visible, a:focus-visible { outline: 2px solid #f97316; outline-offset: 3px; border-radius: 4px; }
+
+    .answer { padding-block: 0 18px; padding-inline: 21px 0; color: rgba(255, 255, 255, .82); }
+    .answer p { margin: 0 0 14px; }
+    .answer ol { margin: 0 0 14px; padding: 0; padding-inline-start: 26px; }
+    .answer li { margin-bottom: 8px; padding-inline-start: 4px; }
+    .answer > :last-child { margin-bottom: 0; }
+    .answer strong { color: #fff; }
+    .answer a { color: rgba(255, 255, 255, .62); text-underline-offset: 3px; }
+
+    footer {
+      position: sticky; bottom: 0; background: #060607;
+      padding: 12px 20px calc(12px + env(safe-area-inset-bottom));
+    }
+    .contact {
+      display: block; max-width: 600px; margin: 0 auto; padding: 14px;
+      border-radius: 12px; background: #f97316; color: #fff;
+      font-weight: 700; line-height: 24px; text-align: center; text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 id="title">よくある質問</h1>
+    <div id="list"></div>
+  </main>
+  <footer><a class="contact" id="contact" href="mailto:applock.support@gmail.com">直接問い合わせる</a></footer>
+
+<script>
+  // 質問と回答は content/<言語>.txt にあります。書き方は README.md を見てください。
+  // [見出し, 問い合わせボタン, 読み込めないとき]
+  const UI = {
+    ja: ["よくある質問", "直接問い合わせる", "読み込めませんでした。通信環境を確認して、もう一度開いてください。"],
+    en: ["Frequently Asked Questions", "Contact Support", "Couldn’t load this page. Check your connection and open it again."],
+    de: ["Häufige Fragen", "Support kontaktieren", "Die Seite konnte nicht geladen werden. Prüfe deine Verbindung und öffne sie erneut."],
+    es: ["Preguntas frecuentes", "Contactar con soporte", "No se ha podido cargar la página. Comprueba la conexión y vuelve a abrirla."],
+    fr: ["Questions fréquentes", "Contacter l’assistance", "Impossible de charger la page. Vérifiez votre connexion et rouvrez-la."],
+    it: ["Domande frequenti", "Contatta l’assistenza", "Impossibile caricare la pagina. Controlla la connessione e riaprila."],
+    ko: ["자주 묻는 질문", "직접 문의하기", "페이지를 불러오지 못했습니다. 연결 상태를 확인하고 다시 열어 주세요."],
+    nl: ["Veelgestelde vragen", "Contact opnemen", "De pagina kon niet worden geladen. Controleer je verbinding en open de pagina opnieuw."],
+    pl: ["Często zadawane pytania", "Skontaktuj się z nami", "Nie udało się wczytać strony. Sprawdź połączenie i otwórz ją ponownie."],
+    "pt-BR": ["Perguntas frequentes", "Falar com o suporte", "Não foi possível carregar a página. Verifique a conexão e abra de novo."],
+    tr: ["Sıkça Sorulan Sorular", "Destekle iletişime geç", "Sayfa yüklenemedi. Bağlantınızı kontrol edip yeniden açın."],
+    vi: ["Câu hỏi thường gặp", "Liên hệ hỗ trợ", "Không tải được trang. Hãy kiểm tra kết nối rồi mở lại."],
+    id: ["Pertanyaan Umum", "Hubungi dukungan", "Halaman tidak dapat dimuat. Periksa koneksi Anda lalu buka lagi."],
+    ar: ["الأسئلة المتكررة", "التواصل مع الدعم", "تعذّر تحميل الصفحة. تحقق من الاتصال ثم افتحها من جديد."],
+    "zh-Hans": ["常见问题", "联系客服", "无法加载页面。请检查网络连接后重新打开。"],
+    "zh-Hant": ["常見問題", "聯絡客服", "無法載入頁面。請檢查網路連線後重新開啟。"]
+  };
+  const params = new URLSearchParams(location.search);
+  if (params.get("app") === "1") document.body.classList.add("in-app");
+
+  function pickLanguage(tag) {
+    const t = tag.toLowerCase();
+    if (/^zh\b/.test(t)) return /hant|tw|hk|mo/.test(t) ? "zh-Hant" : "zh-Hans";
+    if (/^pt\b/.test(t)) return "pt-BR";
+    return Object.hasOwn(UI, t.split("-")[0]) ? t.split("-")[0] : "en";
+  }
+  const lang = pickLanguage(params.get("lang") || navigator.language || "en");
+  const [title, contact, loadError] = UI[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  document.title = `${title} | ${lang === "ja" ? "ロックくん" : "LockKun"}`;
+  document.getElementById("title").textContent = title;
+  document.getElementById("contact").textContent = contact;
+  document.getElementById("contact").href += `?subject=${encodeURIComponent(lang === "ja" ? "[ロックくん] サポート" : "[LockKun] Support")}`;
+
+  const list = document.getElementById("list");
+  const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const inline = s => esc(s)
+    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+    .replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g, '<a href="$2">$1</a>');
+
+  function render(md) {
+    let html = "", open = false, inSteps = false;
+    const endSteps = () => { if (inSteps) html += "</ol>"; inSteps = false; };
+    const endItem = () => { endSteps(); if (open) html += "</div></details>"; open = false; };
+    for (const raw of md.replace(/<!--[\s\S]*?-->/g, "").split(/\r?\n/)) {
+      const line = raw.trim();
+      const question = line.match(/^##\s+(.+?)(?:\s*\{#([\w-]+)\})?$/);
+      const step = line.match(/^\d+\.\s+(.+)$/);
+      if (question) {
+        endItem();
+        html += `<details${question[2] ? ` id="${question[2]}"` : ""}><summary>${inline(question[1])}</summary><div class="answer">`;
+        open = true;
+      } else if (line && open) {
+        if (step) {
+          if (!inSteps) html += "<ol>";
+          inSteps = true;
+          html += `<li>${inline(step[1])}</li>`;
+        } else {
+          endSteps();
+          html += `<p>${inline(line)}</p>`;
+        }
+      }
+    }
+    endItem();
+    return html;
+  }
+
+  function openLinked() {
+    const item = document.getElementById(location.hash.slice(1));
+    if (item && item.tagName === "DETAILS") { item.open = true; item.scrollIntoView(); }
+  }
+
+  fetch(`content/${lang}.txt`, { cache: "no-cache" })
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
+    .then(md => { list.innerHTML = render(md); openLinked(); })
+    .catch(() => { list.textContent = loadError; });
+  addEventListener("hashchange", openLinked);
+</script>
+</body>
+</html>

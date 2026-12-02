@@ -1,0 +1,61 @@
+## Comprei o PRO, mas não consigo usar {#purchase-restore}
+Tente estas etapas na ordem.
+1. Toque em **“PRO”** na parte superior da aba Bloqueio e, na próxima tela, em **“Restaurar compras”**.
+2. Se não funcionar, confira se você está conectado à App Store com **a mesma Conta Apple usada na compra**.
+3. Se ainda não funcionar, **feche o LockKun por completo, abra de novo** e toque outra vez em “Restaurar compras”.
+
+Você pode conferir a assinatura no iPhone em **Ajustes → seu nome → Assinaturas**.
+
+## O bloqueio terminou, mas um app não abre {#lock-stuck}
+1. Na aba Ajustes do LockKun, toque em **“Atualizar”**.
+2. Confira **Agenda** e **Freio**. Os apps escolhidos ali continuam bloqueados mesmo depois que “Bloquear agora” termina.
+3. Se ainda não funcionar, **reinicie o iPhone** e toque outra vez em “Atualizar”.
+
+## O ícone de um app ficou estranho depois do bloqueio {#broken-icon}
+Primeiro, **reinicie o iPhone**. Se não resolver, reinstale o app.
+1. Confira se todos os bloqueios terminaram. Não é possível apagar apps durante um bloqueio.
+2. Toque e segure o app na Tela de Início e escolha **“Apagar App”**.
+3. Instale de novo pela App Store.
+
+Apagar um app também pode apagar os dados dele. Faça antes um backup do que você precisa.
+
+## Um app que escolhi não é bloqueado {#lock-not-working}
+1. Na aba Bloqueio, confira se o app está **selecionado**.
+2. No iPhone, em **Ajustes → Apps → LockKun**, confira se o acesso ao Tempo de Uso está ativado.
+3. **Feche o LockKun por completo, abra de novo** e inicie o bloqueio outra vez.
+4. Se ainda não funcionar, **reinicie o iPhone** e tente de novo.
+
+## Apps que não escolhi também são bloqueados {#extra-apps}
+Ao escolher uma **categoria**, todos os apps dela são bloqueados.
+
+Para bloquear só alguns, desmarque a categoria e escolha os apps um por um.
+
+## Não consigo escolher os apps que quero bloquear {#selection-limit}
+Devido aos limites da Apple, você pode bloquear no máximo **50 apps e 50 sites** por vez.
+
+Para bloquear mais apps, escolha categorias em vez de apps individuais.
+
+## Não encontro o Safari {#safari}
+Digite **“Safari”** no campo de busca da tela de seleção de apps para escolhê-lo.
+
+## Posso bloquear o app Ajustes do iPhone? {#settings-app}
+Não. O app Ajustes não aparece na tela de seleção de apps.
+
+## Iniciei um bloqueio por engano {#lock-mistake}
+Depois de iniciado, o bloqueio **não pode ser encerrado antes da hora.**
+
+Confira os apps e o tempo na tela de confirmação antes de começar.
+
+## Quero cancelar minha assinatura {#purchase-cancel}
+Você pode cancelar no iPhone em **Ajustes → seu nome → Assinaturas → LockKun**.
+
+Cancele **pelo menos 24 horas antes** da próxima renovação. O mesmo vale para o teste grátis.
+
+**Apagar o app não cancela a assinatura.**
+
+[Como cancelar uma assinatura (Apple)](https://support.apple.com/pt-br/118428)
+
+## Quero um reembolso {#purchase-refund}
+A Apple recebe e decide todos os pedidos de reembolso. Faça o pedido diretamente à Apple.
+
+[Como solicitar um reembolso (Apple)](https://support.apple.com/pt-br/118223)

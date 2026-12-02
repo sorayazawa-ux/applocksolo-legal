@@ -1,0 +1,61 @@
+## PRO satın aldım ama kullanamıyorum {#purchase-restore}
+Şu adımları sırayla deneyin.
+1. Kilit sekmesinin üst kısmındaki **“PRO”** düğmesine, ardından açılan ekranda **“Satın Alımları Geri Yükle”** seçeneğine dokunun.
+2. İşe yaramazsa App Store’da **satın alırken kullandığınız Apple Hesabı** ile oturum açtığınızdan emin olun.
+3. Sorun sürerse **LockKun’u tamamen kapatıp yeniden açın** ve “Satın Alımları Geri Yükle” seçeneğine tekrar dokunun.
+
+Aboneliğinizi iPhone’da **Ayarlar → adınız → Abonelikler** bölümünden görebilirsiniz.
+
+## Kilit bitti ama bir uygulama açılmıyor {#lock-stuck}
+1. LockKun’un Ayarlar sekmesinde **“Yenile”** seçeneğine dokunun.
+2. **Program** ve **Fren** sekmelerini kontrol edin. Orada seçilen uygulamalar, anlık kilit bitse bile engelli kalır.
+3. Sorun sürerse **iPhone’unuzu yeniden başlatın** ve “Yenile” seçeneğine tekrar dokunun.
+
+## Kilitten sonra bir uygulama simgesi bozuk görünüyor {#broken-icon}
+Önce **iPhone’unuzu yeniden başlatın**. Düzelmezse uygulamayı yeniden yükleyin.
+1. Tüm kilitlerin bittiğinden emin olun. Kilit sırasında uygulama silinemez.
+2. Ana ekranda uygulamaya basılı tutun ve **“Uygulamayı Sil”** seçeneğini seçin.
+3. App Store’dan yeniden yükleyin.
+
+Bir uygulamayı silmek verilerini de silebilir. Önce ihtiyacınız olanları yedekleyin.
+
+## Seçtiğim uygulama kilitlenmiyor {#lock-not-working}
+1. Kilit sekmesinde uygulamanın **seçili** olduğunu kontrol edin.
+2. iPhone’da **Ayarlar → Uygulamalar → LockKun** bölümünde Ekran Süresi erişiminin açık olduğunu kontrol edin.
+3. **LockKun’u tamamen kapatıp yeniden açın** ve kilidi tekrar başlatın.
+4. Sorun sürerse **iPhone’unuzu yeniden başlatıp** tekrar deneyin.
+
+## Seçmediğim uygulamalar da kilitleniyor {#extra-apps}
+Bir **kategori** seçtiğinizde içindeki tüm uygulamalar kilitlenir.
+
+Yalnızca bazılarını kilitlemek için kategorinin seçimini kaldırın ve uygulamaları tek tek seçin.
+
+## Kilitlemek istediğim uygulamaları seçemiyorum {#selection-limit}
+Apple’ın sınırları nedeniyle aynı anda en fazla **50 uygulama ve 50 web sitesi** kilitleyebilirsiniz.
+
+Daha fazla uygulama kilitlemek için tek tek uygulama yerine kategori seçin.
+
+## Safari’yi bulamıyorum {#safari}
+Uygulama seçme ekranındaki arama alanına **“Safari”** yazarak seçebilirsiniz.
+
+## iPhone’daki Ayarlar uygulamasını kilitleyebilir miyim? {#settings-app}
+Hayır. Ayarlar uygulaması, uygulama seçme ekranında görünmez.
+
+## Yanlışlıkla kilit başlattım {#lock-mistake}
+Başlatılan bir kilit **erken sonlandırılamaz.**
+
+Başlamadan önce onay ekranında uygulamaları ve süreyi kontrol edin.
+
+## Aboneliğimi iptal etmek istiyorum {#purchase-cancel}
+iPhone’da **Ayarlar → adınız → Abonelikler → LockKun** bölümünden iptal edebilirsiniz.
+
+Bir sonraki yenilemeden **en az 24 saat önce** iptal edin. Bu, ücretsiz deneme için de geçerlidir.
+
+**Uygulamayı silmek aboneliği iptal etmez.**
+
+[Abonelik nasıl iptal edilir (Apple)](https://support.apple.com/tr-tr/118428)
+
+## Para iadesi istiyorum {#purchase-refund}
+Tüm iade taleplerini Apple alır ve karara bağlar. Lütfen doğrudan Apple’a başvurun.
+
+[Para iadesi nasıl istenir (Apple)](https://support.apple.com/tr-tr/118223)

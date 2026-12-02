@@ -1,0 +1,61 @@
+## Saya sudah membeli PRO, tetapi tidak bisa memakainya {#purchase-restore}
+Coba langkah-langkah ini secara berurutan.
+1. Ketuk **“PRO”** di bagian atas tab Kunci, lalu ketuk **“Pulihkan Pembelian”** di layar berikutnya.
+2. Jika tidak berhasil, pastikan Anda masuk ke App Store dengan **Akun Apple yang sama seperti saat membeli**.
+3. Jika masih belum berhasil, **tutup LockKun sepenuhnya, buka lagi**, lalu ketuk “Pulihkan Pembelian” sekali lagi.
+
+Anda dapat memeriksa langganan di iPhone melalui **Pengaturan → nama Anda → Langganan**.
+
+## Kunci sudah berakhir, tetapi aplikasi tidak bisa dibuka {#lock-stuck}
+1. Di tab Pengaturan LockKun, ketuk **“Segarkan”**.
+2. Periksa **Jadwal** dan **Rem**. Aplikasi yang dipilih di sana tetap diblokir meskipun “Kunci sekarang” sudah berakhir.
+3. Jika masih belum berhasil, **mulai ulang iPhone** lalu ketuk “Segarkan” lagi.
+
+## Ikon aplikasi terlihat aneh setelah dikunci {#broken-icon}
+Pertama, **mulai ulang iPhone**. Jika belum pulih, instal ulang aplikasinya.
+1. Pastikan semua kunci sudah berakhir. Aplikasi tidak bisa dihapus selama kunci aktif.
+2. Sentuh dan tahan aplikasi di Layar Utama, lalu pilih **“Hapus App”**.
+3. Instal lagi dari App Store.
+
+Menghapus aplikasi juga dapat menghapus datanya. Cadangkan dulu data yang Anda perlukan.
+
+## Aplikasi yang saya pilih tidak terkunci {#lock-not-working}
+1. Di tab Kunci, periksa apakah aplikasi sudah **dipilih**.
+2. Di iPhone, buka **Pengaturan → App → LockKun** dan pastikan akses Durasi Layar aktif.
+3. **Tutup LockKun sepenuhnya, buka lagi**, lalu mulai kunci kembali.
+4. Jika masih belum berhasil, **mulai ulang iPhone** lalu coba lagi.
+
+## Aplikasi yang tidak saya pilih ikut terkunci {#extra-apps}
+Jika Anda memilih **kategori**, semua aplikasi di dalamnya akan terkunci.
+
+Untuk mengunci aplikasi tertentu saja, batalkan pilihan kategori dan pilih aplikasi satu per satu.
+
+## Saya tidak bisa memilih aplikasi yang ingin dikunci {#selection-limit}
+Karena batasan Apple, Anda hanya dapat mengunci maksimal **50 aplikasi dan 50 situs web** sekaligus.
+
+Untuk mengunci lebih banyak aplikasi, pilih kategori, bukan aplikasi satu per satu.
+
+## Saya tidak menemukan Safari {#safari}
+Ketik **“Safari”** di kolom pencarian pada layar pemilihan aplikasi untuk memilihnya.
+
+## Bisakah saya mengunci aplikasi Pengaturan iPhone? {#settings-app}
+Tidak. Aplikasi Pengaturan tidak muncul di layar pemilihan aplikasi.
+
+## Saya tidak sengaja memulai kunci {#lock-mistake}
+Setelah dimulai, kunci **tidak dapat diakhiri lebih awal.**
+
+Periksa aplikasi dan waktunya di layar konfirmasi sebelum memulai.
+
+## Saya ingin berhenti berlangganan {#purchase-cancel}
+Anda dapat membatalkannya di iPhone melalui **Pengaturan → nama Anda → Langganan → LockKun**.
+
+Batalkan **setidaknya 24 jam sebelum** tanggal perpanjangan berikutnya. Ini juga berlaku untuk uji coba gratis.
+
+**Menghapus aplikasi tidak membatalkan langganan.**
+
+[Cara membatalkan langganan (Apple)](https://support.apple.com/id-id/118428)
+
+## Saya ingin pengembalian dana {#purchase-refund}
+Apple menerima dan memutuskan semua permintaan pengembalian dana. Silakan ajukan langsung ke Apple.
+
+[Cara meminta pengembalian dana (Apple)](https://support.apple.com/id-id/118223)

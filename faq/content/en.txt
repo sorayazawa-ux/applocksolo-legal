@@ -1,0 +1,61 @@
+## I purchased PRO, but I can't use it {#purchase-restore}
+Try these steps in order.
+1. Tap **“PRO”** at the top of the Lock tab, then tap **“Restore Purchases”** on the next screen.
+2. If that doesn't work, make sure you're signed in to the App Store with **the same Apple Account you used to purchase**.
+3. If it still doesn't work, **fully close and reopen LockKun**, then tap “Restore Purchases” again.
+
+You can check your subscription in iPhone **Settings → your name → Subscriptions**.
+
+## The lock ended, but I still can't open an app {#lock-stuck}
+1. In LockKun's Settings tab, tap **“Refresh”**.
+2. Check **Schedule** and **Brake**. Apps selected there stay blocked even after Lock Now has ended.
+3. If it still doesn't work, **restart your iPhone** and tap “Refresh” again.
+
+## An app icon looks wrong after a lock {#broken-icon}
+First, **restart your iPhone**. If that doesn't fix it, reinstall the app.
+1. Make sure every lock has ended. You can't delete apps during a lock.
+2. Touch and hold the app on your Home Screen and choose **“Delete App.”**
+3. Install it again from the App Store.
+
+Deleting an app may also delete its data. Back up anything you need first.
+
+## An app I selected isn't locked {#lock-not-working}
+1. In the Lock tab, check that the app is **selected**.
+2. In iPhone **Settings → Apps → LockKun**, check that Screen Time access is on.
+3. **Fully close and reopen LockKun**, then start the lock again.
+4. If it still doesn't work, **restart your iPhone** and try again.
+
+## Apps I didn't select are locked too {#extra-apps}
+When you select a **category**, every app in it is locked.
+
+To lock only certain apps, deselect the category and choose the apps one by one.
+
+## I can't select the apps I want to lock {#selection-limit}
+Due to Apple's limits, you can lock up to **50 apps and 50 websites** at a time.
+
+To lock more apps, select categories instead of individual apps.
+
+## I can't find Safari {#safari}
+Type **“Safari”** in the search field on the app selection screen to select it.
+
+## Can I lock the iPhone Settings app? {#settings-app}
+No. The Settings app doesn't appear on the app selection screen.
+
+## I started a lock by mistake {#lock-mistake}
+Once a lock starts, **it can't be ended early.**
+
+Please check the apps and time on the confirmation screen before you start.
+
+## I want to cancel my subscription {#purchase-cancel}
+You can cancel in iPhone **Settings → your name → Subscriptions → LockKun**.
+
+Cancel **at least 24 hours before** the next renewal date. The same applies to free trials.
+
+**Deleting the app does not cancel your subscription.**
+
+[How to cancel a subscription (Apple)](https://support.apple.com/en-us/118428)
+
+## I want a refund {#purchase-refund}
+Apple handles all refund requests and decisions. Please contact Apple directly.
+
+[How to request a refund (Apple)](https://support.apple.com/en-us/118223)

@@ -1,0 +1,61 @@
+## J’ai acheté PRO, mais je ne peux pas l’utiliser {#purchase-restore}
+Essayez ces étapes dans l’ordre.
+1. Touchez **« PRO »** en haut de l’onglet Bloquer, puis **« Restaurer les achats »** sur l’écran suivant.
+2. Si cela ne fonctionne pas, vérifiez que vous êtes connecté à l’App Store avec **le compte Apple utilisé pour l’achat**.
+3. Si le problème persiste, **fermez complètement LockKun, rouvrez l’app**, puis touchez à nouveau « Restaurer les achats ».
+
+Vous pouvez vérifier votre abonnement sur l’iPhone dans **Réglages → votre nom → Abonnements**.
+
+## Le blocage est terminé, mais une app ne s’ouvre pas {#lock-stuck}
+1. Dans l’onglet Réglages de LockKun, touchez **« Actualiser »**.
+2. Vérifiez **Horaires** et **Frein**. Les apps choisies à ces endroits restent bloquées même après la fin de « Verrouiller maintenant ».
+3. Si le problème persiste, **redémarrez votre iPhone** et touchez à nouveau « Actualiser ».
+
+## L’icône d’une app est anormale après un blocage {#broken-icon}
+Commencez par **redémarrer votre iPhone**. Si cela ne suffit pas, réinstallez l’app.
+1. Vérifiez que tous les blocages sont terminés. Il est impossible de supprimer des apps pendant un blocage.
+2. Maintenez le doigt sur l’app sur l’écran d’accueil et choisissez **« Supprimer l’app »**.
+3. Réinstallez-la depuis l’App Store.
+
+Supprimer une app peut aussi effacer ses données. Sauvegardez d’abord ce dont vous avez besoin.
+
+## Une app choisie n’est pas bloquée {#lock-not-working}
+1. Dans l’onglet Bloquer, vérifiez que l’app est bien **sélectionnée**.
+2. Sur l’iPhone, dans **Réglages → Apps → LockKun**, vérifiez que l’accès à Temps d’écran est activé.
+3. **Fermez complètement LockKun, rouvrez l’app**, puis relancez le blocage.
+4. Si le problème persiste, **redémarrez votre iPhone** et réessayez.
+
+## Des apps que je n’ai pas choisies sont bloquées {#extra-apps}
+Lorsque vous choisissez une **catégorie**, toutes ses apps sont bloquées.
+
+Pour ne bloquer que certaines apps, décochez la catégorie et choisissez les apps une par une.
+
+## Je ne peux pas choisir les apps à bloquer {#selection-limit}
+En raison des limites d’Apple, vous pouvez bloquer au maximum **50 apps et 50 sites web** à la fois.
+
+Pour bloquer plus d’apps, choisissez des catégories plutôt que des apps individuelles.
+
+## Je ne trouve pas Safari {#safari}
+Saisissez **« Safari »** dans le champ de recherche de l’écran de sélection des apps pour le choisir.
+
+## Puis-je bloquer l’app Réglages de l’iPhone ? {#settings-app}
+Non. L’app Réglages n’apparaît pas sur l’écran de sélection des apps.
+
+## J’ai lancé un blocage par erreur {#lock-mistake}
+Une fois lancé, un blocage **ne peut pas être arrêté avant la fin.**
+
+Vérifiez bien les apps et la durée sur l’écran de confirmation avant de commencer.
+
+## Je veux résilier mon abonnement {#purchase-cancel}
+Vous pouvez le résilier sur l’iPhone dans **Réglages → votre nom → Abonnements → LockKun**.
+
+Résiliez **au moins 24 heures avant** le prochain renouvellement. Cela vaut aussi pour l’essai gratuit.
+
+**Supprimer l’app ne résilie pas l’abonnement.**
+
+[Résilier un abonnement (Apple)](https://support.apple.com/fr-fr/118428)
+
+## Je veux un remboursement {#purchase-refund}
+Apple traite toutes les demandes de remboursement et prend la décision. Adressez-vous directement à Apple.
+
+[Demander un remboursement (Apple)](https://support.apple.com/fr-fr/118223)

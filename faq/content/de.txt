@@ -1,0 +1,61 @@
+## Ich habe PRO gekauft, kann es aber nicht nutzen {#purchase-restore}
+Probiere diese Schritte der Reihe nach aus.
+1. Tippe oben im Tab „Sperre“ auf **„PRO“** und dann auf **„Käufe wiederherstellen“**.
+2. Falls das nicht klappt, prüfe, ob du im App Store mit **demselben Apple Account wie beim Kauf** angemeldet bist.
+3. Falls es weiterhin nicht geht, **beende LockKun vollständig, öffne die App neu** und tippe noch einmal auf „Käufe wiederherstellen“.
+
+Dein Abo siehst du auf dem iPhone unter **Einstellungen → dein Name → Abonnements**.
+
+## Die Sperre ist vorbei, aber eine App öffnet sich nicht {#lock-stuck}
+1. Tippe in LockKun im Tab „Einstellungen“ auf **„Aktualisieren“**.
+2. Prüfe **„Zeitplan“** und **„Bremse“**. Dort ausgewählte Apps bleiben blockiert, auch wenn „Jetzt sperren“ beendet ist.
+3. Falls es weiterhin nicht geht, **starte dein iPhone neu** und tippe noch einmal auf „Aktualisieren“.
+
+## Nach der Sperre sieht ein App-Symbol falsch aus {#broken-icon}
+**Starte zuerst dein iPhone neu.** Hilft das nicht, installiere die App neu.
+1. Prüfe, ob alle Sperren beendet sind. Während einer Sperre lassen sich Apps nicht löschen.
+2. Halte die App auf dem Home-Bildschirm gedrückt und wähle **„App löschen“**.
+3. Installiere sie wieder aus dem App Store.
+
+Beim Löschen können auch die Daten der App verloren gehen. Sichere vorher, was du brauchst.
+
+## Eine ausgewählte App wird nicht gesperrt {#lock-not-working}
+1. Prüfe im Tab „Sperre“, ob die App **ausgewählt** ist.
+2. Prüfe auf dem iPhone unter **Einstellungen → Apps → LockKun**, ob der Zugriff auf die Bildschirmzeit aktiviert ist.
+3. **Beende LockKun vollständig, öffne die App neu** und starte die Sperre noch einmal.
+4. Falls es weiterhin nicht geht, **starte dein iPhone neu** und versuche es erneut.
+
+## Auch nicht ausgewählte Apps werden gesperrt {#extra-apps}
+Wenn du eine **Kategorie** auswählst, werden alle Apps darin gesperrt.
+
+Um nur bestimmte Apps zu sperren, wähle die Kategorie ab und wähle die Apps einzeln aus.
+
+## Ich kann die gewünschten Apps nicht auswählen {#selection-limit}
+Aufgrund von Apples Vorgaben kannst du gleichzeitig höchstens **50 Apps und 50 Websites** sperren.
+
+Wenn du mehr Apps sperren möchtest, wähle Kategorien statt einzelner Apps.
+
+## Ich finde Safari nicht {#safari}
+Gib im Suchfeld der App-Auswahl **„Safari“** ein, um es auszuwählen.
+
+## Kann ich die iPhone-App „Einstellungen“ sperren? {#settings-app}
+Nein. Die App „Einstellungen“ erscheint nicht in der App-Auswahl.
+
+## Ich habe versehentlich eine Sperre gestartet {#lock-mistake}
+Eine gestartete Sperre **lässt sich nicht vorzeitig beenden.**
+
+Prüfe Apps und Dauer bitte vor dem Start auf der Bestätigungsseite.
+
+## Ich möchte mein Abo kündigen {#purchase-cancel}
+Du kannst auf dem iPhone unter **Einstellungen → dein Name → Abonnements → LockKun** kündigen.
+
+Kündige **mindestens 24 Stunden vor** der nächsten Verlängerung. Das gilt auch für die kostenlose Testphase.
+
+**Das Löschen der App kündigt dein Abo nicht.**
+
+[Abo kündigen (Apple)](https://support.apple.com/de-de/118428)
+
+## Ich möchte eine Rückerstattung {#purchase-refund}
+Apple bearbeitet alle Rückerstattungen und entscheidet darüber. Bitte wende dich direkt an Apple.
+
+[Rückerstattung beantragen (Apple)](https://support.apple.com/de-de/118223)
