@@ -28,7 +28,7 @@
       <h1>プライバシーポリシー<br><span lang="en">Privacy Policy</span></h1>
       <div class="meta">
         <span>制定日：2026年7月19日</span>
-        <span>最終更新日：2026年12月2日</span>
+        <span>最終更新日：2026年12月4日</span>
       </div>
       <nav class="language-nav" aria-label="言語">
         <ul>
@@ -44,7 +44,7 @@
       <div class="section-card">
         <h3>1. 適用範囲と運営者</h3>
         <p>本ポリシーは、LockKun（旧名称 App Lock、以下「本アプリ」）における情報の取扱いに適用されます。本アプリは、日本の個人開発者が「App Lock Support」の名称で提供しています。</p>
-        <p>本ポリシーは本アプリにおける情報の取扱いを説明します。2026年11月9日に、利用分析、購読情報およびApple Adsの広告効果測定に関する説明を更新しました。2026年12月2日に、「今すぐロック」を利用中の人数の表示に関する説明を追加しました。Apple、Google、RevenueCat、PostHogその他の第三者サービスによる処理には、各社の規約とポリシーも適用されます。</p>
+        <p>本ポリシーは本アプリにおける情報の取扱いを説明します。2026年11月9日に、利用分析、購読情報およびApple Adsの広告効果測定に関する説明を更新しました。2026年12月2日に、「今すぐロック」を利用中の人数の表示に関する説明を、2026年12月4日にその不正利用の防止に関する説明を追加しました。Apple、Google、RevenueCat、PostHogその他の第三者サービスによる処理には、各社の規約とポリシーも適用されます。</p>
 
         <h3>2. 本アプリが端末内で取り扱う情報</h3>
         <p>本アプリは、機能提供のため、次の情報を端末内で取り扱います。</p>
@@ -56,7 +56,7 @@
           <li>広告表示間隔を管理する時刻と処理済みロックセッション識別子</li>
           <li>StoreKitから取得する商品情報と、端末上で確認する現在の購入利用権</li>
         </ul>
-        <p>これらのうち、ロックと予約に必要な情報は、アプリ本体と拡張機能が連携するため、App GroupのUserDefaultsに保存されます。広告表示間隔の情報は標準UserDefaultsに保存されます。コード監査では、Keychain、独自ファイル、CloudKit、iCloud、Firebase、独自サーバーへの保存処理は確認されませんでした。ただし、「今すぐロック」の利用中人数を表示するための終了予定時刻だけは、第5節のとおりCloud Firestoreへ送信・保存します。</p>
+        <p>これらのうち、ロックと予約に必要な情報は、アプリ本体と拡張機能が連携するため、App GroupのUserDefaultsに保存されます。広告表示間隔の情報は標準UserDefaultsに保存されます。コード監査では、Keychain、独自ファイル、CloudKit、iCloud、Firebase、独自サーバーへの保存処理は確認されませんでした。ただし、「今すぐロック」の利用中人数を表示するための終了予定時刻だけは、第5節のとおりCloud Firestoreへ送信・保存します。また、第5節のFirebase App Checkが使う確認用の情報は、SDKがKeychainとUserDefaultsに保存します。</p>
 
         <h3>3. スクリーンタイム関連情報</h3>
         <p>ユーザーがスクリーンタイムを許可すると、本アプリのDevice Activity Report拡張機能は、iOSが提供する範囲で次の情報を端末内で集計し、画面に表示します。</p>
@@ -88,7 +88,8 @@
         <p>本アプリが追加するカスタムイベントは、ロック・予約・分析・ヘルプ・PRO画面・広告の表示や操作、ロックの成功または失敗、対象の種類と件数の区分、ロック時間の区分、分析画面で選択された日が「今日・昨日・先週」等のどの区分か、に限られます。本アプリはFirebase AnalyticsへユーザーIDや任意のユーザープロパティを設定せず、選択したアプリ名、Webサイト名、Screen Timeトークン、Bundle Identifier、個別の利用時間、ピックアップ数、通知数、分析で選択した実際の日付、予約内容を送信しません。</p>
         <p>本アプリはPostHog（米国リージョン）も使用し、App Store本番インストールに限って、同じ大まかなカスタムイベント、アプリのライフサイクルおよび画面表示イベントを送信します。PostHogのランダムなインストール識別子をRevenueCatのApp User IDおよび購読イベントの照合に使用します。氏名やメールアドレスをこの照合のために収集しません。選択したアプリ名、Webサイト名、Screen Timeトークン、Bundle Identifier、個別の利用時間、ピックアップ数、通知数、分析で選択した実際の日付、予約内容を送信しません。</p>
         <p>PostHogのSession Replay、スクリーンショット録画、ネットワーク計測、ログ収集、生のUI操作自動収集、rage click、SurveyおよびFeature Flagイベントは有効にしません。PostHogは、この節に記載した大まかなイベント分析だけに使用します。</p>
-        <p>「今すぐロック」を利用中の人数を表示するため、本アプリはロックを開始したときに、ランダムに作成した文書IDとロックの終了予定時刻だけをCloud Firestore（Google）へ送信し、途中で終了したときや無料枠の上限で終了時刻が早まったときは、その終了時刻に更新します。この文書IDはロックごとに新しく作成し、Firebase Analytics、PostHog、RevenueCatの識別子やユーザーIDとは関連付けません。アプリ名、Webサイト名、Screen Timeトークン、選択した対象、予約内容は送信しません。アプリは、終了予定時刻が現在より後の件数だけを取得して表示します。終了予定時刻を過ぎた記録は人数に数えませんが、自動では削除されず、運営者が削除するまでCloud Firestoreに残ります。通信に伴い、GoogleがIPアドレス等の接続情報を処理する場合があります。</p>
+        <p>「今すぐロック」を利用中の人数を表示するため、本アプリはロックを開始したときに、ランダムに作成した文書IDとロックの終了予定時刻だけをCloud Firestore（Google）へ送信し、途中で終了したときや無料枠の上限で終了時刻が早まったときは、その終了時刻に更新します。更新時には、記録を作成した端末であることを示すランダムな値も送信します。記録が作成・更新された時刻はCloud Firestoreに残ります。この文書IDとランダムな値はロックごとに新しく作成し、Firebase Analytics、PostHog、RevenueCatの識別子やユーザーIDとは関連付けません。アプリ名、Webサイト名、Screen Timeトークン、選択した対象、予約内容は送信しません。アプリは、終了予定時刻が現在より後の件数だけを取得して表示します。終了予定時刻を過ぎた記録は人数に数えませんが、自動では削除されず、運営者が削除するまでCloud Firestoreに残ります。通信に伴い、GoogleがIPアドレス等の接続情報を処理する場合があります。</p>
+        <p>この人数の改ざんや不正な読み取りを防ぐため、本アプリはFirebase App Check（Google）とAppleのApp Attestを使用します。本アプリが正規のものであることを確認するための情報（App Attestの証明データと、それをもとに発行される短期間有効なトークン）がAppleおよびGoogleで処理されます。この確認に、氏名、メールアドレス、選択した対象、Screen Timeの情報は使用しません。</p>
         <p>Firebase Crashlytics、Firebase Authentication、Remote Config、Functions、Performanceは使用していません。一方、Google Mobile Ads SDK自体のPrivacy Manifestは、広告および分析目的で製品操作、性能、診断、広告データ等を、分析目的でクラッシュデータを収集する可能性があると宣言しています。そのため、本アプリ全体として「Analyticsまたはクラッシュ情報を一切収集しない」とは表明しません。</p>
 
         <p>自動ロックの登録結果、作動時の制限適用結果、初回の成功、別日の再利用、有料機能の利用段階とイベント発生時刻を計測します。拡張機能の記録は端末内に一時保存し、アプリの次回起動時に送信します。選択した対象や設定した予約時刻は送信しません。</p>
@@ -130,7 +131,7 @@
         <h3>12. 保存期間と削除</h3>
         <ul>
           <li>ロック対象、予約、設定、累計・日別ロック記録は、ユーザーが変更・削除するか、アプリの保存領域がiOSにより削除されるまで端末内に保存されます。コード上に一律の自動削除期間はありません。</li>
-          <li>「今すぐロック」の利用中人数のためにCloud Firestoreへ送信した記録（ランダムな文書IDと終了予定時刻）には自動削除期間がなく、運営者が削除するまで残ります。ユーザーと関連付けていないため、特定のユーザーの記録を探して削除することはできません。</li>
+          <li>「今すぐロック」の利用中人数のためにCloud Firestoreへ送信した記録（ランダムな文書ID、終了予定時刻、更新時のランダムな値、作成・更新時刻）には自動削除期間がなく、運営者が削除するまで残ります。ユーザーと関連付けていないため、特定のユーザーの記録を探して削除することはできません。</li>
           <li>予約はアプリ内で編集、無効化または削除できます。対象は再選択により上書きできます。</li>
           <li>本アプリには、すべてのローカル記録を一括削除する専用画面は確認されませんでした。アプリ削除後のApp Groupデータの扱いはiOS、バックアップ、復元状況に依存します。</li>
           <li>StoreKitの購入履歴はApple Accountに関連してAppleが保持します。アプリを削除してもサブスクリプションは解約されません。</li>
@@ -169,7 +170,7 @@
       <div class="section-card">
         <h3>1. Scope and provider</h3>
         <p>This policy applies to information handled by LockKun, formerly App Lock (the “App”). The App is provided by an individual developer in Japan under the public contact name “App Lock Support.”</p>
-        <p>This policy explains how the App handles information. Updated on November 9, 2026, to describe usage analytics, subscription information, and Apple Ads attribution, and on December 2, 2026, to describe the Lock Now live count. Processing by Apple, Google, RevenueCat, PostHog, or another third party is also subject to that provider’s terms and policies.</p>
+        <p>This policy explains how the App handles information. Updated on November 9, 2026, to describe usage analytics, subscription information, and Apple Ads attribution, on December 2, 2026, to describe the Lock Now live count, and on December 4, 2026, to describe how that count is protected from abuse. Processing by Apple, Google, RevenueCat, PostHog, or another third party is also subject to that provider’s terms and policies.</p>
 
         <h3>2. Information handled on the device</h3>
         <p>To provide its features, the App handles the following information on the device:</p>
@@ -181,7 +182,7 @@
           <li>Time of the last ad and a processed lock-session identifier used to control ad frequency</li>
           <li>StoreKit product information and current purchase entitlements checked on the device</li>
         </ul>
-        <p>Information needed by the App and its extensions is stored in App Group UserDefaults. Ad-frequency information is stored in standard UserDefaults. The code audit found no use of Keychain, custom data files, CloudKit, iCloud, Firebase, or a developer-operated server for storing this information, except that the planned end time used for the Lock Now live count is sent to and stored in Cloud Firestore as described in Section 5.</p>
+        <p>Information needed by the App and its extensions is stored in App Group UserDefaults. Ad-frequency information is stored in standard UserDefaults. The code audit found no use of Keychain, custom data files, CloudKit, iCloud, Firebase, or a developer-operated server for storing this information, except that the planned end time used for the Lock Now live count is sent to and stored in Cloud Firestore as described in Section 5. The SDK for Firebase App Check, also described in Section 5, stores its verification data in Keychain and UserDefaults.</p>
 
         <h3>3. Screen Time information</h3>
         <p>When Screen Time access is granted, the Device Activity Report extension processes the following information made available by iOS on the device and displays the results:</p>
@@ -213,7 +214,8 @@
         <p>The custom events added by the App are limited to views and interactions for Lock, Scheduled/Timer Lock, Analysis, Help, PRO screens, and ads; lock success or failure; buckets for target type, target count, and lock duration; and a category such as today, yesterday, or previous week for the date selected in Analysis. The App does not set a user ID or custom user properties in Firebase Analytics and does not send selected app names, website names, Screen Time tokens, bundle identifiers, individual usage duration, pickup counts, notification counts, selected analysis dates, or schedule contents.</p>
         <p>The App also uses PostHog in the US region. Only on App Store production installations, it sends the same coarse custom events plus application-lifecycle and screen-view events. The App uses the random PostHog installation identifier as the RevenueCat App User ID to correlate subscription events with product usage. It does not collect names or email addresses for this linkage and does not send selected app names, website names, Screen Time tokens, bundle identifiers, individual usage duration, pickup counts, notification counts, selected analysis dates, or schedule contents.</p>
         <p>PostHog Session Replay, screenshot recording, network telemetry, log capture, raw automatic UI-interaction capture, rage clicks, Surveys, and Feature Flag events are disabled. PostHog is used only for the coarse event analytics described in this section.</p>
-        <p>To show how many people are using Lock Now, the App sends Cloud Firestore (Google) only a randomly generated document ID and the planned end time when a lock starts, and updates that end time if the lock ends early or the free-tier limit moves it earlier. The document ID is new for every lock and is not linked to Firebase Analytics, PostHog, or RevenueCat identifiers or to any user ID. App names, website names, Screen Time tokens, selected targets, and schedules are not sent. The App only retrieves the number of records whose planned end time is still in the future. Records whose planned end time has passed are no longer counted, but they are not deleted automatically and remain in Cloud Firestore until the provider deletes them. Google may process connection information such as an IP address when the App communicates with Cloud Firestore.</p>
+        <p>To show how many people are using Lock Now, the App sends Cloud Firestore (Google) only a randomly generated document ID and the planned end time when a lock starts, and updates that end time if the lock ends early or the free-tier limit moves it earlier. An update also includes a random value showing that it comes from the device that created the record. Cloud Firestore keeps the times at which a record was created and updated. The document ID and the random value are new for every lock and are not linked to Firebase Analytics, PostHog, or RevenueCat identifiers or to any user ID. App names, website names, Screen Time tokens, selected targets, and schedules are not sent. The App only retrieves the number of records whose planned end time is still in the future. Records whose planned end time has passed are no longer counted, but they are not deleted automatically and remain in Cloud Firestore until the provider deletes them. Google may process connection information such as an IP address when the App communicates with Cloud Firestore.</p>
+        <p>To prevent tampering with this count and unauthorized reading of its records, the App uses Firebase App Check (Google) and Apple App Attest. Apple and Google process information used to confirm that the App is genuine: App Attest attestation data and the short-lived token issued from it. Names, email addresses, selected targets, and Screen Time information are not used for this check.</p>
         <p>The App does not use Firebase Crashlytics, Firebase Authentication, Remote Config, Functions, or Performance. However, the Google Mobile Ads privacy manifest declares potential collection of product interaction, performance, diagnostic, and advertising data for advertising and analytics, and crash data for analytics. The App therefore does not state that it collects no analytics or crash information at all.</p>
 
         <p>We measure automatic-lock registration and shield-application results, first observed success, use on different days, premium-feature stages, and event occurrence times. Extension records are temporarily stored on the device and sent when the App next opens. Selected targets and configured schedule times are excluded.</p>
@@ -255,7 +257,7 @@
         <h3>12. Retention and deletion</h3>
         <ul>
           <li>Targets, schedules, settings, and total/daily lock records remain on the device until changed or deleted by the user or until iOS removes the App’s storage. The code defines no automatic retention period.</li>
-          <li>Records sent to Cloud Firestore for the Lock Now live count (a random document ID and planned end time) have no automatic deletion period and remain until the provider deletes them. Because they are not linked to a user, records belonging to a particular user cannot be identified and deleted.</li>
+          <li>Records sent to Cloud Firestore for the Lock Now live count (a random document ID, the planned end time, the random value sent with an update, and creation and update times) have no automatic deletion period and remain until the provider deletes them. Because they are not linked to a user, records belonging to a particular user cannot be identified and deleted.</li>
           <li>A schedule can be edited, disabled, or deleted in the App. Targets can be overwritten by selecting them again.</li>
           <li>The audit found no dedicated control that deletes all local records at once. What remains after app deletion depends on iOS, backups, and restoration behavior.</li>
           <li>Apple retains StoreKit purchase history with the Apple Account. Deleting the App does not cancel a subscription.</li>
